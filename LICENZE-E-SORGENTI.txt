@@ -1,0 +1,72 @@
+LUXGRAPH RETROGAMING — COMPONENTI E PROVENIENZA
+
+Questa raccolta conserva le condizioni e i crediti dei singoli componenti.
+La loro inclusione non trasferisce diritti sui giochi commerciali o sui BIOS.
+Il setup 2.0.0 include solo i cinque esempi gratuiti descritti sotto.
+Le licenze originali dei singoli componenti restano applicabili.
+
+Dashboard Luxgraph: sorgenti C# inclusi in Source/Frontend.
+Immagini dell'interfaccia: generate per il progetto; prompt in
+frontend/assets/GRAFICA-FOTOGRAFICA.txt.
+
+MAME 0.289: https://github.com/mamedev/mame/tree/mame0289
+https://www.mamedev.org/legal.html — GPL-2.0 e BSD; licenze in Licenses/Components.
+RetroArch 1.22.2: https://github.com/libretro/RetroArch/tree/v1.22.2 — GPL-3.0.
+Core Libretro: versioni e download in frontend/console-emulator-sources.json;
+informazioni e licenza del singolo core in emulators/RetroArch-Win64/info.
+FCEUmm: https://github.com/libretro/libretro-fceumm
+Snes9x: https://github.com/snes9xgit/snes9x
+Genesis Plus GX: https://github.com/ekeeke/Genesis-Plus-GX
+SwanStation: https://github.com/libretro/swanstation
+Flycast: https://github.com/flyinghead/flycast
+VICE: https://github.com/libretro/vice-libretro
+Fuse: https://github.com/libretro/fuse-libretro — GPLv3; sorgenti in Source/Cores.
+PUAE: https://github.com/libretro/libretro-uae
+Mupen64Plus Next: https://github.com/libretro/mupen64plus-libretro-nx
+Beetle PCE Fast: https://github.com/libretro/beetle-pce-fast-libretro
+Stella: https://github.com/libretro/stella
+FinalBurn Neo: https://github.com/libretro/FBNeo
+
+PCSX2 2.8.2: https://github.com/PCSX2/pcsx2/tree/v2.8.2
+Licenze originali in Licenses/PCSX2 (include ThirdPartyLicenses.html).
+Dolphin 2609a: https://github.com/dolphin-emu/dolphin — licenze in
+emulators/Dolphin-x64/COPYING e Licenses.
+Supermodel v0.4-20261107-git-d0cdfa1:
+https://github.com/trzy/Supermodel/tree/d0cdfa1 — LICENSE.txt nella sua cartella.
+
+VLC/libVLC: https://www.videolan.org/vlc/ e https://code.videolan.org/videolan/vlc
+Licenze originali VLC in Licenses; i plugin mantengono le proprie licenze.
+FFmpeg 8.1.2 full build: https://www.gyan.dev/ffmpeg/builds/ e
+https://ffmpeg.org/releases/ffmpeg-8.1.2.tar.xz — GPL e licenze dei componenti
+come dichiarato nella build; LICENSE e README originali in Licenses.
+.NET 8 runtime: https://github.com/dotnet/runtime e https://github.com/dotnet/wpf
+LICENSE e ThirdPartyNotices originali nella cartella runtime.
+Microsoft Visual C++ Redistributable: pacchetto Microsoft originale, firmato,
+conservato in prerequisites. Si applicano le sue condizioni di licenza.
+Qt, SDL e altre librerie mantengono le licenze indicate dagli emulatori.
+
+GIOCHI
+Miniplanets Remix REV04 — Javier Degirolmo (Sik), licenza zlib.
+https://github.com/sikthehedgehog/miniplanets
+Project MD — Javier Degirolmo (Sik), GPLv3; repository completo del commit
+usato per il binario incluso in Source/Games/projectmd-source.zip.
+https://github.com/sikthehedgehog/projectmd
+Snake64 — David R. Van Wagner, MIT. Licenza originale e sorgente BASIC inclusi.
+https://github.com/davervw/c-snake
+
+Glulander — Vasco Costa, GPLv3. Build FredyGames: sorgenti base, patch e ricetta inclusi.
+https://github.com/vascocosta/glulander
+Escape from Cnossus — Felix Pleșoianu, codice MIT e grafica CC0.
+https://github.com/notimetoplay/spectral-dungeons
+Sorgenti, patch e ricette in Source/Games; licenze in Licenses/Games.
+Asset Spectrum generato: frontend/assets/GRAFICA-SPECTRUM.txt.
+
+Immagini e video degli esempi sono catture locali dei cinque giochi sopra
+elencati, con i rispettivi crediti e licenze. Le immagini di presentazione
+usano schermate del titolo, senza copertine commerciali scaricate da terzi.
+Non sono inclusi i giochi e i media della raccolta personale C64/arcade.
+
+Il file manifest-installazione.json accanto al setup identifica i file della
+distribuzione mediante SHA256. Le licenze originali hanno precedenza su questo
+riepilogo. La distribuzione pubblica dei componenti GPL richiede che i sorgenti
+corrispondenti siano messi a disposizione secondo le rispettive condizioni.

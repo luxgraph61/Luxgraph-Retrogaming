@@ -1,0 +1,67 @@
+LUXGRAPH RETROGAMING 2.0.0 — EDIZIONE PULITA
+
+Installazione offline per Windows 10/11 a 64 bit. Scegli una cartella diversa
+dalla raccolta MAME originale. Il runtime .NET è privato e incluso.
+
+Sono inclusi la dashboard fotografica Luxgraph, MAME, RetroArch con i soli core
+dei sistemi visibili, PCSX2, Dolphin, Supermodel, riproduzione e creazione video.
+Non sono inclusi i sistemi portatili rimossi dalla dashboard.
+
+GIOCHI GRATUITI INCLUSI
+Miniplanets Remix REV04, di Javier Degirolmo (Sik), per Mega Drive.
+Project MD (2012-04-29), di Javier Degirolmo (Sik), per Mega Drive.
+Snake64, di David R. Van Wagner (2025), per Commodore 64.
+Glulander (GPLv3) ed Escape from Cnossus (MIT/CC0), per ZX Spectrum.
+Guida specifica: frontend/SPECTRUM.txt.
+Ogni esempio comprende immagine di presentazione, screenshot, galleria e
+anteprima MP4 registrata localmente. Sono disponibili senza Internet.
+Licenze originali in Licenses/Games; sorgenti di Project MD e Snake64 in
+Source/Games. Gli screenshot di presentazione non sono confezioni originali.
+Gli autori dei giochi non sono gli autori di Luxgraph Retrogaming.
+
+VERSIONE 2.0.0 — 12/12/2026
+Visualizzazione selezionabile: Icone e copertine oppure Elenco testuale veloce.
+La scelta viene salvata; il gioco selezionato rimane lo stesso.
+La vista testuale non carica le copertine della griglia. Le anteprime a destra
+restano disponibili; Video automatici può essere disattivato.
+
+NOVITÀ DELLA VERSIONE 2.0.0
+Nuova sezione ZX Spectrum con Fuse, impostazioni per gioco e due esempi.
+Copertine grandi e vista elenco, schede dettagliate e galleria ingrandibile.
+Ricerca immagini su richiesta, video automatici e supporto MP4/WebM.
+Catalogo Nastri edicola C64: scegli collana e numero per consultare la fonte
+e importare programmi nel formato disponibile. Richiede Internet; le cassette
+commerciali da edicola e le loro immagini non sono incluse nel setup.
+Guida: frontend/LIBRERIA-MEDIA-E-NASTRI-C64.txt.
+
+AVVIO E COMANDI
+Apri Luxgraph Retrogaming dal menu Start oppure dal collegamento sul desktop.
+Invio/Start avvia. Frecce o levetta per muoversi, Z/X/A/S per le azioni.
+Nei giochi arcade: 5/Select inserisce credito, Invio/1/Start avvia.
+RetroArch: F1 menu; Esc o Select + Start esce.
+Snake64: il gioco parte automaticamente. Joystick porta 2 oppure Z e / per
+girare rispetto alla testa. Invio/Fire alterna pausa e ripresa. Blocc Scorr
+disattiva il focus; poi F11 apre il menu e F10 esce.
+Il pannello Test joypad consente di controllare i pulsanti Coin e Start.
+
+AGGIUNGERE GIOCHI E BIOS
+Usa Arcade, console e BIOS > Importa giochi. Per i set arcade conserva lo ZIP
+originale; per i giochi GD-ROM importa anche i CHD nella sottocartella prevista.
+PS1, PS2, NAOMI, NAOMI 2 e Atomiswave possono richiedere BIOS da aggiungere
+separatamente. Amiga usa AROS se manca un Kickstart originale, con compatibilità
+limitata. I BIOS proprietari e i giochi commerciali non fanno parte del setup.
+
+DATI PERSONALI
+ROM, BIOS, salvataggi, preferenze e cache della raccolta originale non vengono
+copiati. I nuovi dati rimangono nella cartella scelta per questa installazione.
+L'aggiornamento conserva preferenze, metadati e immagini già personalizzate.
+La disinstallazione conserva giochi, media e impostazioni personali; per una rimozione
+totale controlla la cartella residua dopo avere salvato ciò che vuoi tenere.
+Il setup rifiuta di sovrascrivere una raccolta Luxgraph precedente non marcata
+come installazione di questa distribuzione.
+
+Al termine il setup può installare le librerie Microsoft Visual C++ necessarie
+ad alcuni emulatori. Se il componente è già presente non viene reinstallato.
+La richiesta Windows per tale componente proviene dall'installer firmato Microsoft.
+
+Licenze e provenienza dei componenti: LICENZE-E-SORGENTI.txt.

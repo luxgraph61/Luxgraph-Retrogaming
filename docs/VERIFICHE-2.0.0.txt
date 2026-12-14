@@ -1,0 +1,31 @@
+LUXGRAPH RETROGAMING 2.0.0 — VERIFICHE
+Data: 12/12/2026
+
+Installer Windows x64: Luxgraph-Retrogaming-Setup-2.0.0.exe
+Dimensione: 368215489 byte (circa 351,2 MiB).
+SHA256: 759D20D88ADCE48ED02FDB960193FD850103C7E6D7EC0F5B781EE6FAD2EFFB7F
+
+MAME e 20 profili emulatori; cinque esempi gratuiti: Miniplanets Remix,
+Project MD, Snake64, Glulander, Escape from Cnossus. Le cinque immagini di
+presentazione, le gallerie e i video locali vengono decodificati offline.
+
+PROVE SUL SETUP EFFETTIVO, IN UNA CARTELLA CON SPAZI
+Installazione nuova e bootstrap con runtime privato: exit 0.
+Copertine, gallerie e video dei cinque esempi: exit 0.
+Selettore icone/elenco: exit 0; scelta salvata, selezione conservata,
+120 scorrimenti testuali senza nuove copertine richieste.
+Spectrum: exit 0; due esempi, foto, tastiera porta 3, profili per gioco,
+avvio nativo, cambio modello 128K e video verificati.
+Aggiornamento simulato dai dati 1.1: exit 0; nuovi esempi aggiunti e
+preferenze, scheda personale e copertina personalizzata conservate.
+Protezione raccolta: exit 7 su raccolta fittizia, sentinella conservata.
+Disinstallazione: exit 0; ROM, BIOS, salvataggi, preferenze e media personali
+conservati; runtime rimosso.
+
+Risultati dettagliati: installer-tests-2.0.0.json.
+Manifest dei file: manifest-installazione-2.0.0.json.
+Hash degli asset: SHA256SUMS.txt.
+
+Le prove sono state eseguite su questo PC, non in una macchina Windows pulita.
+Non equivalgono a una verifica di compatibilità di tutti i giochi o di tutti
+gli emulatori. Il setup non è firmato digitalmente.

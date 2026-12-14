@@ -1,0 +1,31 @@
+# Uso della dashboard
+
+## Visualizzazioni
+
+Nel pannello sinistro, VISUALIZZAZIONE offre Icone e copertine ed Elenco testuale veloce. Puoi cambiare in qualsiasi momento: la scelta è salvata e il gioco selezionato viene mantenuto. La griglia carica solo le immagini visibili, con cache limitata. L'elenco non carica le copertine della griglia; il pannello di anteprima continua a mostrare il gioco selezionato. Video automatici è un comando indipendente.
+
+## Giochi e schede
+
+Scegli il sistema, cerca un titolo e usa filtri, generi o classifiche disponibili. Invio/Start o GIOCA avvia. Scheda gioco apre descrizione, dati disponibili, istruzioni, galleria e video. La quantità di informazioni dipende dal gioco e dai media presenti. Completa immagini ricerca nuove immagini solo su richiesta.
+
+## Comandi
+
+- Arcade: inserire credito e poi Start; nei profili predefiniti 5/Select e Invio/1/Start.
+- Console: generalmente Start/Invio, con comandi specifici nella scheda.
+- RetroArch standard: F1 menu; Esc oppure Select+Start per uscire.
+- C64 e Spectrum: Blocc Scorr alterna il focus; disattivarlo prima di F11 (menu) o F10 (uscita).
+- Spectrum: Select apre la tastiera virtuale. Impostazioni Spectrum cambia modello e joystick per il singolo gioco. Seleziona nel gioco lo stesso tipo di joystick, se richiesto.
+- Glulander: S/Start due volte, O/P per muovere, Spazio per spinta, N per continuare.
+- Escape from Cnossus: N/Start, poi 1/2/3 per il bonus o 0; movimento 5/6/7/8, G raccoglie, D scale, I inventario, H aiuto.
+
+## Importazione e file originali
+
+I file esterni importati vengono copiati nella libreria. Dopo aver verificato il gioco puoi rimuovere l'originale esterno se non ti serve. Un file già nella cartella gestita viene usato direttamente: cancellandolo rimuovi il gioco. Un'immagine CUE/GDI/M3U può riferirsi ad altri file: mantieni l'insieme completo. Conserva gli ZIP dei set arcade senza scompattarli.
+
+## Eliminazione e recupero spazio
+
+Elimina gioco prepara un elenco dei file da rimuovere. Controlla prima di confermare; dischi, tracce, media e dati personali possono avere dimensioni importanti. I file condivisi e le dipendenze vengono valutati dalla procedura. Conserva un backup dei salvataggi importanti.
+
+## Nastri edicola C64
+
+Apri Nastri edicola C64, scegli collana e numero e consulta i programmi disponibili dalla fonte. Il catalogo richiede Internet. Gli eventuali file importati e i loro media sono dati personali; non vengono aggiunti al setup pubblico.

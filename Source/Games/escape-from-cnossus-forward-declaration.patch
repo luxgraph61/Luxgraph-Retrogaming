@@ -1,0 +1,11 @@
+--- a/cnossus.bas
++++ b/cnossus.bas
+@@ -452,6 +452,8 @@
+ 
+ dim cellwidth, cellheight as ubyte
+ 
++declare function subdivideHigh(x1 as ubyte, y1 as ubyte, x2 as ubyte, y2 as ubyte) as ubyte
++
+ function subdivideWide(x1 as ubyte, y1 as ubyte, x2 as ubyte, y2 as ubyte) _
+ as ubyte
+ 	dim w, h, x, y, wall1, wall2, doory as ubyte

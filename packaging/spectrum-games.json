@@ -1,0 +1,26 @@
+[
+  {
+    "File": "console-roms/spectrum/Glulander.tap",
+    "Title": "Glulander",
+    "Maker": "Vasco Costa",
+    "Year": "2024",
+    "Players": 1,
+    "Genre": "Simulazione / Lander",
+    "Description": "Un programma spaziale portoghese del 1569 spedisce sulla Luna un modulo di legno. Devi accompagnarlo sulle piattaforme verdi controllando carburante e velocità verticale. È un gioco per Spectrum 48K: pianifica gli spostamenti orizzontali e dosa la spinta per evitare un atterraggio troppo violento.",
+    "Instructions": "Premi S due volte: titolo, storia, poi primo livello. O/P spostano a sinistra/destra; Spazio aziona il propulsore; N continua dopo un atterraggio o un incidente. Cerca le piazzole verdi e mantieni VY sotto 5,8 m/s. Sul joypad: Start invia S, sinistra/destra corrispondono a O/P, azione 1 e Su azionano il propulsore, azioni 3/4 inviano N. Il profilo di questo gioco usa tasti personalizzati.",
+    "Source": "https://github.com/vascocosta/glulander",
+    "License": "GPLv3. Build FredyGames con patch alla lettura dello schermo; sorgente esatto, patch e ricetta di compilazione inclusi. Autore: Vasco Costa."
+  },
+  {
+    "File": "console-roms/spectrum/Escape from Cnossus.tap",
+    "Title": "Escape from Cnossus",
+    "Maker": "Felix Pleșoianu / No Time To Play",
+    "Players": 1,
+    "Genre": "Avventura / Roguelike",
+    "Description": "Interpreti il Minotauro mentre cerchi una via d'uscita da venti piani di labirinti generati casualmente. L'esplorazione è a turni: raccogli oggetti, gestisci le risorse e affronta le creature muovendoti verso di loro. Gli ambienti e gli oggetti usano una grafica essenziale a caratteri, tipica dei roguelike.",
+    "Instructions": "Premi N (Start del joypad) per una nuova partita. Scegli poi il bonus iniziale con 1/2/3 oppure 0 per nessuno. Muoviti con 5/6/7/8: sinistra, giù, su, destra. G raccoglie, D scende le scale, O apre, E mangia, A attiva una luce, I mostra l'inventario, L la legenda e H l'aiuto. Il punto attende un turno. Sul joypad: croce direzionale per 5/6/7/8; azione 1 = G, azione 3 = D, azione 4 = I. Usa la tastiera fisica o quella virtuale per gli altri comandi.",
+    "Source": "https://github.com/notimetoplay/spectral-dungeons",
+    "License": "Codice MIT, grafica CC0. Build FredyGames con una dichiarazione di funzione aggiunta; sorgente, patch e ricetta di compilazione inclusi.",
+    "Year": "2013"
+  }
+]

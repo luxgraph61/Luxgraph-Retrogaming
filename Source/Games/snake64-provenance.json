@@ -1,0 +1,11 @@
+{
+  "Commit": "1610eb5a053f4147376370e5461276e732005335",
+  "Repository": "https://github.com/davervw/c-snake",
+  "License": "MIT",
+  "Files": {
+    "snake64.bas": "Snake64-source.bas",
+    "snake64.prg": "Snake64.prg",
+    "LICENSE": "Snake64-LICENSE.txt",
+    "README.md": "Snake64-README.md"
+  }
+}

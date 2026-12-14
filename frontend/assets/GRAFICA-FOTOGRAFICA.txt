@@ -1,0 +1,31 @@
+LUXGRAPH RETROGAMING — TEMA FOTOGRAFICO
+7 novembre 2026
+
+Immagini create con lo strumento integrato image_gen.
+Sono immagini generate in stile fotografico, non fotografie d'archivio.
+
+File utilizzati dall'applicazione:
+C:\mame\frontend\assets\luxgraph-hardware-photo-v1.png
+C:\mame\frontend\assets\luxgraph-room-photo-v1.png
+
+L'atlante hardware contiene 20 celle, 5 colonne e 4 righe. La corrispondenza
+è definita tramite identificatori stabili in IllustratedTheme.cs e non
+dipende dall'ordine o dal numero dei sistemi della dashboard.
+Gli asset precedenti sono conservati nella stessa cartella.
+
+Rimossi dall'interfaccia: Game Boy, Game Boy Color, Game Boy Advance,
+Nintendo DS, PSP e Game Gear. ROM, salvataggi e file degli emulatori
+rimangono sul disco. Gli emulatori condivisi con altri sistemi restano
+usabili per le console mantenute.
+
+PROMPT ATLANTE HARDWARE
+Use case: product-mockup. Asset type: a single photographic contact sheet / hardware texture atlas for the Luxgraph Retrogaming native app. Create ONE landscape image divided into EXACTLY FIVE equal-width columns and FOUR equal-height rows, 20 clean rectangular cells, no gutters, no outer margins. Each cell is an independent high-end REALISTIC PRODUCT PHOTOGRAPH of the specified vintage hardware, centered, entirely contained with 7% breathing room, photographed three-quarter view on the same dark navy studio tabletop/background. Real molded plastic grain, minor age wear, realistic buttons, reflections, true camera optics, sharp focus, tasteful cyan and magenta rim lights but neutral key light so consoles remain recognizable. It must look photographic, NOT an illustration, vector icon, cartoon, game screenshot, UI mockup, plastic toy render, or stylized 3D. Absolutely no captions or overlay words; labels will be rendered by the app. All objects clearly distinct and historically recognizable. Exact cell order left-to-right:
+ROW 1: a classic upright 1980s arcade cabinet with joystick, colorful buttons and active CRT; Nintendo NES frontloader gray console with rectangular controller; European Super Nintendo with gray shell and colorful round controller buttons; black Sega Mega Drive model 1 with rounded cartridge bay and controller; original gray Sony PlayStation with circular disc lid and controller.
+ROW 2: black Sony PlayStation 2 standing vertically with DualShock; white Sega Dreamcast console and controller with VMU slot; purple Nintendo GameCube cube and matching controller; beige Commodore 64 breadbin computer keyboard and black joystick; beige Commodore Amiga 500 keyboard computer and beige mouse.
+ROW 3: black Nintendo 64 and distinctive three-prong controller; black Sega Master System model 1 with red accent and rectangular controller; white compact NEC PC Engine with white controller; Atari 2600 woodgrain black console and joystick; Japanese white candy arcade cabinet, screen on, colorful six-button control panel (FinalBurn Neo section).
+ROW 4: red Daytona-style Sega Model 2 sit-down racing arcade cabinet, steering wheel and seat; blue Sega Model 3 racing arcade cabinet with steering wheel and seat; yellow Sega NAOMI Crazy Taxi-style upright driving arcade cabinet; tall white Sega NAOMI 2 fighting-game cabinet with blue/red joystick controls; red Sammy Atomiswave upright arcade cabinet with dark control panel.
+Perfect regular 5 by 4 grid and fixed order are essential for cropping. Every cabinet photographed as a physical machine, every screen with a small colorful game attract image. No handheld consoles. Rich contrast, authentic photographic surfaces, luxury retro hardware catalog.
+
+PROMPT SFONDO
+Use case: photorealistic-natural. Asset type: full-screen background photograph for the Luxgraph Retrogaming desktop launcher. A genuine-looking professional wide-angle interior photograph of a beautiful collector's retro arcade room at night, horizontal 16:10 composition, physically realistic materials, absolutely NOT illustration, cartoon, vector, videogame render, fantasy or polished plastic CGI. Dark charcoal brick wall, cyan and hot magenta neon strips along the upper wall, warm practical hanging lights. A real 1980s upright arcade cabinet with lit CRT and colored buttons partly visible at the far left edge; a real vintage racing arcade cabinet partly visible on far right edge; shelves of classic home consoles and boxed games along upper right and left edges, carefully arranged. Central 70 percent of image deliberately dark uncluttered charcoal wall with subtle natural brick texture to sit behind translucent UI panels. Top left-central area has dark free space for the application's own Luxgraph Retrogaming logo, DO NOT write any words or logos. Rich photographic cyan and magenta reflections on real wood and textured surfaces around the edges, subtle ambient haze, natural reflections and imperfect everyday detail, realistic lens perspective. No people, no interfaces, no UI panels, no overlay typography, no watermarks. Photographic realism is the highest priority, moody luxury arcade lounge, attractive vivid colors around perimeter but dark readable center.
+

@@ -1,0 +1,5 @@
+Luxgraph Retrogaming — immagine Spectrum generata con image_gen integrato.
+Asset: luxgraph-spectrum-photo-v1.png
+Modalità: built-in. Non è una fotografia storica.
+Prompt finale:
+Use case: product-mockup. Create a single photorealistic catalog photograph asset for the existing Luxgraph Retrogaming Windows emulator dashboard. Subject: an authentic classic Sinclair ZX Spectrum 48K home computer from 1982, black low wedge case, distinctive small dark grey rubber keys, tiny white Spectrum branding and original diagonal rainbow stripes at the bottom right. The computer alone, entire object clearly visible with generous margins, 3/4 elevated front view showing its keyboard, no monitor, no controllers, no other devices. Dark midnight navy seamless studio backdrop; subtle cyan rim lighting on the left and magenta rim lighting on the right, matching a neon arcade room. Realistic plastic texture, professionally photographed, sharp, clean silhouette. Landscape 4:3 composition. No added poster text, no UI, no invented keypads, no exaggerated redesign, no pixel-art or cartoon styling.
