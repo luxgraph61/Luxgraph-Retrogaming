@@ -1,14 +1,28 @@
-# Luxgraph Retrogaming 2.0
+# Luxgraph Retrogaming 2.1
 
 Una sala giochi per Windows con un'unica interfaccia per MAME, console e home computer. Grafica fotografica in stile arcade, comandi da joypad, tastiera e mouse, copertine grandi, anteprime video e schede dei giochi.
 
-**Versione 2.0.0 — 12/12/2026.** Il programma integra MAME e 20 profili di sistema. Il setup include cinque esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
+**Versione 2.1.0.** Il programma integra MAME e 20 profili di sistema. Il setup include cinque esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
 
 ![Luxgraph Retrogaming 2.0](docs/images/dashboard-2.0.0.png)
 
 ## Download e installazione
 
-Scarica **Luxgraph-Retrogaming-Setup-2.0.0.exe** dalla [Release v2.0.0](https://github.com/luxgraph61/Luxgraph-Retrogaming/releases/tag/v2.0.0). Il collegamento sarà disponibile dopo la pubblicazione della release.
+| Quale file serve? | Download per Windows 10/11 a 64 bit |
+|---|---|
+| Ho già installato la 2.0 con il setup | [Aggiornamento 2.1.0 · 2,3 MB](https://drive.google.com/file/d/1Rwni1C21pcXmlcgafp_APaSn8kMzHzAM/view) |
+| Installo Luxgraph per la prima volta | [Setup completo 2.1.0 · 351 MiB](https://drive.google.com/file/d/1iUfOoKu1xwvCGe0u0swg58KaH1sa4Qxk/view) |
+
+Chiudi Luxgraph e gli emulatori. Per aggiornare la 2.0 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
+
+I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.1.0.txt).
+
+### Novità della 2.1
+
+- Aggiornamenti su richiesta da Google Drive, con controllo del file e possibilità di interrompere il download.
+- Selezione multipla tramite spunte, Ctrl, Maiusc o tutti i risultati della ricerca. **La cancellazione è definitiva.** Controlla l’elenco dei file e lo spazio occupato prima di confermare. I salvataggi personali sono facoltativi e i file condivisi con giochi rimasti vengono protetti.
+- PS2 e Xbox 360. Corregge l’attivazione di XInput nelle installazioni da setup. In **Joypad PS2 / Xbox** puoi scegliere la porta e controllare la risposta dei comandi. La configurazione è stata verificata via software. La prova con il joypad fisico resta da completare.
+- Diagnostica PS2 per immagini CHD con intestazione non valida.
 
 Richiede Windows 10/11 a 64 bit. Il runtime .NET privato e i componenti per immagini/video sono inclusi. Il setup può richiedere l'installazione delle librerie Microsoft Visual C++ ufficiali se mancanti.
 
@@ -56,9 +70,9 @@ Il catalogo **Nastri edicola C64** permette di consultare collana e numero e acc
 
 - [Installazione, aggiornamento e disinstallazione](docs/INSTALLAZIONE.md)
 - [Uso, controlli, importazione e problemi comuni](docs/USO.md)
-- [Note di rilascio 2.0](RELEASE-NOTES-2.0.0.md)
+- [Note di rilascio 2.1](RELEASE-NOTES-2.1.0.md)
 - [Changelog](CHANGELOG.md)
 - [Compilazione del frontend](docs/SVILUPPO.md)
 - [Componenti e sorgenti](docs/COMPONENTI.md)
 
-Il repository contiene i sorgenti del frontend e la documentazione. L'installer, i sorgenti upstream e gli hash si allegano alla Release; i grandi file binari non vanno caricati con Add file nel repository.
+Il repository contiene i sorgenti del frontend e la documentazione. I sorgenti dei componenti terzi sono disponibili nella [release 2.0](https://github.com/luxgraph61/Luxgraph-Retrogaming/releases/tag/v2.0.0).

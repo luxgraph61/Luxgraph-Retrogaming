@@ -1,9 +1,9 @@
-# Installazione 2.0 — 12/12/2026
+# Installazione 2.1.0
 
 ## Prima installazione
 
-1. Scarica il setup dalla Release GitHub e, se desiderato, confronta SHA256SUMS.txt.
-2. Esegui Luxgraph-Retrogaming-Setup-2.0.0.exe su Windows 10/11 x64.
+1. Scarica il [setup completo dal README](../README.md#download-e-installazione) e confronta le [impronte SHA-256](../SHA256-2.1.0.txt).
+2. Esegui Luxgraph-Retrogaming-Setup-2.1.0.exe su Windows 10/11 x64.
 3. Scegli una cartella in cui hai accesso in scrittura, diversa dalla raccolta originale C:\mame.
 4. Se mancano le librerie Microsoft Visual C++, il setup può proporre il componente originale Microsoft.
 5. Avvia Luxgraph dal menu Start o dal desktop. I cinque esempi e i loro media funzionano offline.
@@ -11,6 +11,15 @@
 La configurazione del runtime e degli emulatori viene inizializzata rispetto alla cartella di installazione. Non occorre installare separatamente .NET per usare il setup.
 
 ## Aggiornamento
+
+| Quale file serve? | Download per Windows 10/11 a 64 bit |
+|---|---|
+| Ho già installato la 2.0 con il setup | [Aggiornamento 2.1.0 · 2,3 MB](https://drive.google.com/file/d/1Rwni1C21pcXmlcgafp_APaSn8kMzHzAM/view) |
+| Installo Luxgraph per la prima volta | [Setup completo 2.1.0 · 351 MiB](https://drive.google.com/file/d/1iUfOoKu1xwvCGe0u0swg58KaH1sa4Qxk/view) |
+
+Chiudi Luxgraph e gli emulatori. Per aggiornare la 2.0 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
+
+I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](../SHA256-2.1.0.txt).
 
 Chiudi dashboard ed emulatori. Se la vecchia cartella è stata creata da un precedente setup Luxgraph, usa la stessa destinazione. Il setup conserva i file personali esistenti e aggiunge gli esempi mancanti. Non installare il setup sopra una raccolta MAME originale priva del marcatore di questa distribuzione: il setup rifiuta tale destinazione.
 

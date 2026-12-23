@@ -1,4 +1,4 @@
-LUXGRAPH RETROGAMING 2.0.0 — EDIZIONE PULITA
+LUXGRAPH RETROGAMING 2.1.0 — EDIZIONE PULITA
 
 Installazione offline per Windows 10/11 a 64 bit. Scegli una cartella diversa
 dalla raccolta MAME originale. Il runtime .NET è privato e incluso.
@@ -65,3 +65,5 @@ ad alcuni emulatori. Se il componente è già presente non viene reinstallato.
 La richiesta Windows per tale componente proviene dall'installer firmato Microsoft.
 
 Licenze e provenienza dei componenti: LICENZE-E-SORGENTI.txt.
+
+NOVITA VERSIONE 2.1: aggiornamenti da Google Drive, eliminazione multipla e joypad Xbox per PS2. Leggi NOVITA-2.1.txt.

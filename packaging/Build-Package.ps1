@@ -1,4 +1,4 @@
-param([string]$Version='2.0.0',[string]$Root=(Split-Path $PSScriptRoot -Parent))
+param([string]$Version='2.1.0',[string]$Root=(Split-Path $PSScriptRoot -Parent))
 $ErrorActionPreference='Stop'
 $ProgressPreference='SilentlyContinue'
 $root=[IO.Path]::GetFullPath($Root)
@@ -27,12 +27,13 @@ function Text([string]$relative,[string]$value){
 }
 function Json([string]$relative,$value){Text $relative ($value | ConvertTo-Json -Depth 15)}
 
-foreach($name in @('ArcadeDesk.exe','ArcadeDesk.dll','ArcadeDesk.runtimeconfig.json','rankings.json','console-emulator-sources.json','retroarch.cfg','retroarch-core-options.cfg','console-xinput.cfg','console-3d.cfg','analog-console-input.cfg','computer-input.cfg','computer-core-options.cfg','amiga-input.cfg','c64-input.cfg','spectrum-input.cfg','arcade-input.cfg','flycast-arcade.cfg','flycast-arcade.opt','console-recording.cfg','console-recording-display.cfg','console-recording-snes.cfg')){Put (Join-Path $root ('frontend\'+$name)) ('frontend\'+$name)}
+foreach($name in @('ArcadeDesk.exe','ArcadeDesk.dll','ArcadeDesk.runtimeconfig.json','rankings.json','update-source.json','console-emulator-sources.json','retroarch.cfg','retroarch-core-options.cfg','console-xinput.cfg','console-3d.cfg','analog-console-input.cfg','computer-input.cfg','computer-core-options.cfg','amiga-input.cfg','c64-input.cfg','spectrum-input.cfg','arcade-input.cfg','flycast-arcade.cfg','flycast-arcade.opt','console-recording.cfg','console-recording-display.cfg','console-recording-snes.cfg')){Put (Join-Path $root ('frontend\'+$name)) ('frontend\'+$name)}
 foreach($name in @('luxgraph-room-photo-v1.png','luxgraph-hardware-photo-v1.png','luxgraph-spectrum-photo-v1.png','GRAFICA-FOTOGRAFICA.txt','GRAFICA-SPECTRUM.txt')){Put (Join-Path $root ('frontend\assets\'+$name)) ('frontend\assets\'+$name)}
 Put (Join-Path $root 'frontend\data\arcade-catalog.json') 'frontend\data\arcade-catalog.json'
 foreach($name in @('game-details.json','edicola-c64-series.json')){Put (Join-Path $root ('frontend\data\'+$name)) ('frontend\data\'+$name)}
 Put (Join-Path $root 'frontend\LIBRERIA-MEDIA-E-NASTRI-C64.txt') 'frontend\LIBRERIA-MEDIA-E-NASTRI-C64.txt'
 Put (Join-Path $root 'frontend\SPECTRUM.txt') 'frontend\SPECTRUM.txt'
+Put (Join-Path $root 'frontend\NOVITA-2.1.txt') 'NOVITA-2.1.txt'
 Put (Join-Path $root 'folders\Genre.ini') 'folders\Genre.ini'
 Put (Join-Path $root 'mame.exe') 'mame.exe'
 # MAME's current engine is sufficient for new imports; obsolete tools and debug
@@ -60,6 +61,7 @@ Tree 'Licenses\PCSX2' (Join-Path $ps2 'docs')
 $old=[IO.File]::ReadAllText((Join-Path $ps2 'inis\PCSX2.ini'))
 $ini="[UI]`r`nLanguage = it_IT`r`nSetupWizardIncomplete = false`r`nConfirmShutdown = false`r`nPauseOnFocusLoss = false`r`nHideMouseCursor = false`r`n`r`n[Folders]`r`nBios = bios`r`nMemoryCards = memcards`r`nSavestates = sstates`r`nSnapshots = snaps`r`n`r`n[Filenames]`r`nBIOS = `r`n"
 foreach($section in @('Pad1','Hotkeys')){$match=[regex]::Match($old,'(?ms)^\['+[regex]::Escape($section)+'\]\s*\r?\n.*?(?=^\[|\z)');if($match.Success){$ini+="`r`n"+$match.Value}}
+$ini+="`r`n[InputSources]`r`nXInput = true`r`nSDL = false`r`nDInput = false`r`n"
 Text 'emulators\PCSX2\inis\PCSX2.ini' $ini
 
 $gc=Join-Path $root 'emulators\Dolphin-x64'

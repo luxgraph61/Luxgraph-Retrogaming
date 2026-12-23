@@ -1,4 +1,4 @@
-param([string]$Version='2.0.0')
+param([string]$Version='2.1.0')
 $ErrorActionPreference='Stop'
 $workspace='C:\mame'
 $setup=Join-Path $workspace ('distribuzione\Luxgraph-Retrogaming-Setup-'+$Version+'.exe')
@@ -37,6 +37,14 @@ try{
  if($report.SpectrumTestExit -ne 0){throw 'Verifica Spectrum nel setup non riuscita'}
  Copy-Item -LiteralPath (Join-Path $testRoot 'frontend\logs\spectrum-checks.txt') -Destination (Join-Path $logRoot 'spectrum-checks.txt')
 
+ $report.Features21TestExit=Run (Join-Path $testRoot 'frontend\ArcadeDesk.exe') @('--features21-test')
+ if($report.Features21TestExit -ne 0){throw 'Verifica nuove funzioni 2.1 non riuscita'}
+ Copy-Item -LiteralPath (Join-Path $testRoot 'frontend\logs\features21-checks.txt') -Destination (Join-Path $logRoot 'features21-checks.txt')
+ $source=Get-Content (Join-Path $testRoot 'frontend\update-source.json') -Raw | ConvertFrom-Json
+ $report.UpdateSourcePresent=($source.ManifestFileId -eq '1TL5MeKMC1gZJMuVxcNu1DsoscNXnqUji')
+ $pcsx=Get-Content (Join-Path $testRoot 'emulators\PCSX2\inis\PCSX2.ini') -Raw
+ $report.Ps2XInputEnabled=($pcsx -match '(?ms)^\[InputSources\].*?XInput = true')
+ if(-not $report.UpdateSourcePresent -or -not $report.Ps2XInputEnabled){throw 'Sorgente aggiornamenti o input PS2 non incluso'}
  # Simulate the data of a 1.1 installation. Upgrade must merge new bundled
  # metadata and initialize new path tokens even when the root stays the same.
  $settings=Get-Content (Join-Path $testRoot 'frontend\package.json') -Raw | ConvertFrom-Json
@@ -56,13 +64,23 @@ try{
  $customCover=Join-Path $testRoot ($planet.MediaFolder+'/cover.png')
  Copy-Item -LiteralPath (Join-Path $testRoot ($planet.MediaFolder+'/screenshot.png')) -Destination $customCover -Force
  $coverHash=(Get-FileHash $customCover -Algorithm SHA256).Hash
+ $upgradeSentinels=@('console-roms\c64\Mio-gioco.prg','emulators\PCSX2\bios\personale.bin','emulators\PCSX2\memcards\personale.ps2')
+ foreach($relative in $upgradeSentinels){$target=Join-Path $testRoot $relative;[IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($target)) | Out-Null;[IO.File]::WriteAllText($target,'dato-personale-da-conservare')}
  $report.UpgradeInstallExit=Install (Join-Path $logRoot 'upgrade.log')
  if($report.UpgradeInstallExit -ne 0){throw 'Aggiornamento non riuscito'}
+ $report.UpgradeUserDataPreserved=(@($upgradeSentinels | Where-Object { -not(Test-Path -LiteralPath (Join-Path $testRoot $_)) -or [IO.File]::ReadAllText((Join-Path $testRoot $_)) -ne 'dato-personale-da-conservare'}).Count -eq 0)
+ if(-not $report.UpgradeUserDataPreserved){throw 'Dati personali modificati durante aggiornamento'}
  $after=Get-Content $metadataPath -Raw | ConvertFrom-Json
  $report.NewExampleMerged=(@($after | Where-Object {$_.File -like 'console-roms/spectrum/*'}).Count -eq 2)
  $report.PersonalDescriptionPreserved=(@($after | Where-Object Title -eq 'Project MD - scheda personale').Count -eq 1)
  $report.PreferencesPreserved=((Get-FileHash $prefsPath -Algorithm SHA256).Hash -eq $prefHash)
  $report.CustomCoverPreserved=((Get-FileHash $customCover -Algorithm SHA256).Hash -eq $coverHash)
+ # Package checks expect exactly the bundled examples. The extra personal-game
+ # fixture has already been verified after upgrade; remove only that fixture.
+ $extraGame=[IO.Path]::GetFullPath((Join-Path $testRoot 'console-roms\c64\Mio-gioco.prg'))
+ if(-not $extraGame.StartsWith($testRoot+'\',[StringComparison]::OrdinalIgnoreCase)){throw 'Fixture fuori destinazione'}
+ if([IO.File]::ReadAllText($extraGame) -ne 'dato-personale-da-conservare'){throw 'Contenuto fixture inatteso'}
+ Remove-Item -LiteralPath $extraGame
  $report.UpgradePackageTestExit=Run (Join-Path $testRoot 'frontend\ArcadeDesk.exe') @('--package-test')
  if(-not $report.NewExampleMerged -or -not $report.PersonalDescriptionPreserved -or -not $report.PreferencesPreserved -or -not $report.CustomCoverPreserved -or $report.UpgradePackageTestExit -ne 0){throw 'Un controllo di conservazione dei dati non è riuscito'}
 

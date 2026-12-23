@@ -29,3 +29,11 @@ Elimina gioco prepara un elenco dei file da rimuovere. Controlla prima di confer
 ## Nastri edicola C64
 
 Apri Nastri edicola C64, scegli collana e numero e consulta i programmi disponibili dalla fonte. Il catalogo richiede Internet. Gli eventuali file importati e i loro media sono dati personali; non vengono aggiunti al setup pubblico.
+
+
+## Funzioni della versione 2.1
+
+- Aggiornamenti su richiesta da Google Drive, con controllo del file e possibilità di interrompere il download.
+- Selezione multipla tramite spunte, Ctrl, Maiusc o tutti i risultati della ricerca. **La cancellazione è definitiva.** Controlla l’elenco dei file e lo spazio occupato prima di confermare. I salvataggi personali sono facoltativi e i file condivisi con giochi rimasti vengono protetti.
+- PS2 e Xbox 360. Corregge l’attivazione di XInput nelle installazioni da setup. In **Joypad PS2 / Xbox** puoi scegliere la porta e controllare la risposta dei comandi. La configurazione è stata verificata via software. La prova con il joypad fisico resta da completare.
+- Diagnostica PS2 per immagini CHD con intestazione non valida.

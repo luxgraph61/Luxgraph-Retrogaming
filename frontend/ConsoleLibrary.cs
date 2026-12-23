@@ -57,7 +57,7 @@ public static partial class ConsoleLibrary {
   }}GameMetadata.Enrich(result);return result;
  }
  public static void Refresh(){Store.Games=Store.Games.Where(g=>!IsConsole(g)).Concat(Scan()).OrderBy(g=>g.Title).ToList();Store.Save("catalog.json",Store.Games);Discovery.Load();}
- public static async Task<Tuple<int,string>> Launch(Game game){var p=Profiles.FirstOrDefault(x=>x.Id==game.System);if(p==null)throw new Exception("Console non riconosciuta.");EnsureReady(p);if(!File.Exists(game.FilePath))throw new Exception("Il file ROM non è più presente nella cartella.");PlayStationDisc.Check(p,game.FilePath);if(p.Arcade)ArcadeSupport.RequireReady(p,game.FilePath);Prepare(p);
+ public static async Task<Tuple<int,string>> Launch(Game game){var p=Profiles.FirstOrDefault(x=>x.Id==game.System);if(p==null)throw new Exception("Console non riconosciuta.");if(!File.Exists(game.FilePath))throw new Exception("Il file ROM non è più presente nella cartella.");PlayStationDisc.Check(p,game.FilePath);EnsureReady(p);if(p.Arcade)ArcadeSupport.RequireReady(p,game.FilePath);Prepare(p);
   var args=LaunchArguments(p,game.FilePath,game);var info=new ProcessStartInfo(Executable(p)){WorkingDirectory=Path.GetDirectoryName(Executable(p)),UseShellExecute=false,CreateNoWindow=true,RedirectStandardOutput=true,RedirectStandardError=true};foreach(string a in args)info.ArgumentList.Add(a);
   using(var process=new Process{StartInfo=info})using(var cancel=new CancellationTokenSource()){
    process.Start();

@@ -62,6 +62,8 @@ public static class PlayStationDisc {
   if(profile.Id!="ps1"&&profile.Id!="ps2")return null;
   if(profile.Id=="ps2"&&ConsoleLibrary.IsPs2Bios(file))
    throw new InvalidDataException(Path.GetFileName(file)+" è un BIOS PS2. Usa Console > Importa BIOS.");
+  string chdError=ChdIntegrity.Error(file,true);
+  if(chdError!=null)throw new InvalidDataException(chdError);
   string disc=Identify(file);
   if(profile.Id=="ps2"&&disc!=null&&disc.StartsWith("PS1 ",StringComparison.Ordinal))
    throw new InvalidDataException("Disco "+disc+". Importalo in Sony PlayStation (PS1), scegliendo il file CUE se presente.");

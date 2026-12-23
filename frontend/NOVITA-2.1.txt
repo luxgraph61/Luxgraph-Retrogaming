@@ -1,0 +1,60 @@
+LUXGRAPH RETROGAMING 2.1.0
+
+AGGIORNAMENTI DEL PROGRAMMA
+Nel pannello a sinistra scegli Aggiornamenti programma e poi Verifica aggiornamenti.
+Gli aggiornamenti arrivano dalla condivisione Google Drive di Luxgraph. Non serve
+un account Google per scaricarli. Prima di eseguire il setup vengono controllate
+la dimensione e l'impronta SHA256. Un download incompleto non viene eseguito.
+Il pulsante Annulla interrompe il download. Eventuali limiti di quota di Drive
+vengono segnalati: riprovare più tardi.
+L'installazione parte soltanto dopo il tuo consenso e usa la stessa cartella.
+Chiudi prima i giochi. ROM aggiunte, BIOS, preferiti, salvataggi e impostazioni
+personali vengono conservati dall'installer.
+La versione 2.0 non aveva questo comando: installa una volta il setup 2.1 nella
+stessa cartella della versione installata. Le versioni successive si possono
+cercare dal programma. La raccolta originale C:\mame non va sovrascritta con il
+setup: installalo separatamente. Anche lì puoi verificare il canale Drive.
+
+ELIMINAZIONE MULTIPLA DEFINITIVA
+Spunta il quadratino in alto a sinistra sulle copertine. Puoi anche usare Ctrl
+per aggiungere/rimuovere una voce e Shift per selezionare un intervallo.
+Nella vista testuale usa Ctrl/clic e Shift/clic. Ctrl+A o Seleziona tutti i
+risultati seleziona solo i giochi del filtro attuale. Deseleziona tutti azzera.
+Cambiando filtro la selezione viene ricreata: verifica il numero sul pulsante
+Elimina prima di procedere. Cambiare vista icone/testo mantiene la selezione.
+Premi Elimina N giochi: controlla titoli, file, spazio e file conservati.
+Puoi conservare salvataggi e impostazioni personali togliendo la relativa spunta.
+Soltanto ELIMINA DEFINITIVAMENTE procede. Invio, Esc e Annulla non cancellano.
+I file non passano dal Cestino. I dischi condivisi con giochi non selezionati,
+le memory card condivise, i BIOS e gli originali esterni restano conservati.
+Se un parent MAME è necessario ad altre varianti, seleziona anche le varianti
+da rimuovere oppure conserva il parent. I file sono ricontrollati prima della
+rimozione; modifiche o file in uso interrompono l'operazione.
+
+JOYPAD XBOX 360 / PS2
+Usa Joypad PS2 / Xbox nel pannello a sinistra, oppure Ripristina comandi quando
+è selezionato un gioco PS2. Il test mostra tutte e quattro le porte XInput,
+le levette, i grilletti e i pulsanti in tempo reale.
+Lascia Automatico per usare il primo controller collegato, oppure scegli una
+porta. Salva e applica abilita XInput e associa il pad al Controller 1 PS2 come
+DualShock 2. La configurazione precedente è in backup/ps2-input.
+Il vecchio installer ometteva InputSources pur usando associazioni XInput:
+il nuovo pacchetto include la sorgente e la controlla prima di avviare PCSX2.
+La tastiera rimane utilizzabile. Puoi disattivare la gestione automatica per
+personalizzare il controller direttamente da PCSX2. Eventuali profili specifici
+dei giochi sono segnalati nel test e possono sostituire le associazioni globali.
+A = Croce, B = Cerchio, X = Quadrato, Y = Triangolo. Start avvia.
+Back + Start chiude la console. Anche frecce, Invio e Z/X/A/S sono disponibili.
+Guida ufficiale: https://pcsx2.net/docs/configuration/controllers/
+
+COME PUBBLICARE UN AGGIORNAMENTO (GESTORE)
+Conserva la cartella Drive di distribuzione accessibile a Chiunque abbia il link
+come Lettore. Carica il nuovo setup; annota il suo ID. Genera il catalogo con:
+  packaging/Build-DriveManifest.ps1 -Installer percorso_setup.exe -InstallerFileId ID -Version 2.2.0
+Sostituisci il contenuto del file luxgraph-update.json esistente (Gestisci versioni
+su Drive), senza cancellarlo o ricrearlo: il suo ID deve rimanere invariato.
+Carica sempre prima il setup e aggiorna il JSON solo dopo averlo verificato.
+Se cambi ID del catalogo, configura il nuovo link nel pannello Aggiornamenti.
+Conserva gli installer delle versioni già pubblicate per consentire il rollback
+manuale e non cancellare quello ancora indicato dal catalogo.
+Drive è uno spazio di distribuzione: eventuali limiti di download dipendono da Google.

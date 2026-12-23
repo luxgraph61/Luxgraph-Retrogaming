@@ -12,17 +12,21 @@ public class RemovalPlan {
  public List<string> Preserved=new List<string>();
  public long Bytes{get{return Files.Sum(f=>f.SharedStorage?0:f.Bytes);}}
 }
-public static class GameRemoval {
+public static partial class GameRemoval {
  static readonly StringComparer Paths=StringComparer.OrdinalIgnoreCase;
  static string Full(string path){return Path.GetFullPath(path);}
  static bool Under(string file,string folder){return Full(file).StartsWith(Full(folder).TrimEnd('\\','/')+Path.DirectorySeparatorChar,StringComparison.OrdinalIgnoreCase);}
  public static bool Safe(string file){string path=Full(file),root=Full(Store.Root).TrimEnd('\\','/');if(!Under(path,root))return false;for(string part=path;part!=null;part=Path.GetDirectoryName(part)){if((File.Exists(part)||Directory.Exists(part))&&(File.GetAttributes(part)&FileAttributes.ReparsePoint)!=0)return false;if(Paths.Equals(part,root))return true;}return false;}
  static void Add(RemovalPlan plan,string path,string kind,bool personal=false){path=Full(path);if(!File.Exists(path))return;if(!Safe(path)){plan.Preserved.Add("Percorso esterno o collegamento conservato: "+path);return;}if(plan.Files.Any(f=>Paths.Equals(f.Path,path)))return;var file=new FileInfo(path);plan.Files.Add(new RemovalFile{Path=path,Kind=kind,Personal=personal,Bytes=file.Length,Modified=file.LastWriteTimeUtc.Ticks,SharedStorage=ArcadeSupport.SharedStorage(path)});}
- static IEnumerable<string> Walk(string folder){if(!Directory.Exists(folder)||!Safe(Path.Combine(folder,"__guard__")))yield break;foreach(string f in Directory.EnumerateFiles(folder))if(Safe(f))yield return Full(f);foreach(string sub in Directory.EnumerateDirectories(folder))if((File.GetAttributes(sub)&FileAttributes.ReparsePoint)==0)foreach(string file in Walk(sub))yield return file;}
+ [ThreadStatic]static Dictionary<string,List<string>> walkCache;
+ [ThreadStatic]static Dictionary<string,Tuple<HashSet<string>,List<string>>> bundleCache;
+ static IEnumerable<string> Walk(string folder){if(walkCache==null)return WalkUncached(folder);List<string> found;string key=Full(folder);if(!walkCache.TryGetValue(key,out found)){found=WalkUncached(folder).ToList();walkCache[key]=found;}return found;}
+ static IEnumerable<string> WalkUncached(string folder){if(!Directory.Exists(folder)||!Safe(Path.Combine(folder,"__guard__")))yield break;foreach(string f in Directory.EnumerateFiles(folder))if(Safe(f))yield return Full(f);foreach(string sub in Directory.EnumerateDirectories(folder))if((File.GetAttributes(sub)&FileAttributes.ReparsePoint)==0)foreach(string file in WalkUncached(sub))yield return file;}
  static void Tree(RemovalPlan plan,string folder,string kind,bool personal=false){foreach(string file in Walk(folder))Add(plan,file,kind,personal);}
- static HashSet<string> Bundle(string file,List<string> warnings){var result=new HashSet<string>(Paths);Collect(Full(file),result,warnings);return result;}
+ static HashSet<string> Bundle(string file,List<string> warnings){string key=Full(file);Tuple<HashSet<string>,List<string>> cached;if(bundleCache!=null&&bundleCache.TryGetValue(key,out cached)){warnings.AddRange(cached.Item2);return cached.Item1;}var result=new HashSet<string>(Paths);var messages=new List<string>();Collect(key,result,messages);warnings.AddRange(messages);if(bundleCache!=null)bundleCache[key]=Tuple.Create(result,messages);return result;}
  static void Collect(string file,HashSet<string> result,List<string> warnings){if(!result.Add(file)||!File.Exists(file))return;if(!Safe(file)){warnings.Add("Collegamento o file esterno conservato: "+file);return;}try{foreach(string reference in ConsoleMedia.References(file))Collect(reference,result,warnings);}catch(Exception ex){if(!(ex is IOException)&&!(ex is ArgumentException)&&!(ex is UnauthorizedAccessException))throw;warnings.Add("Descrittore non leggibile: "+file);}}
- public static RemovalPlan Build(Game game,bool personal=true){var plan=new RemovalPlan{Game=game,IncludePersonal=personal};if(game==null||!Regex.IsMatch(game.Id??"","^[a-zA-Z0-9_-]+$")){plan.Blocked="Seleziona un gioco valido.";return plan;}var games=Store.Games.Where(g=>!ConsoleLibrary.IsConsole(g)).Concat(ConsoleLibrary.Scan()).ToList();
+ public static RemovalPlan Build(Game game,bool personal=true){return BuildWithCatalog(game,personal,Store.Games.Where(g=>!ConsoleLibrary.IsConsole(g)).Concat(ConsoleLibrary.Scan()).ToList());}
+ static RemovalPlan BuildWithCatalog(Game game,bool personal,List<Game> games){var plan=new RemovalPlan{Game=game,IncludePersonal=personal};if(game==null||!Regex.IsMatch(game.Id??"","^[a-zA-Z0-9_-]+$")){plan.Blocked="Seleziona un gioco valido.";return plan;}
   if(ConsoleLibrary.IsConsole(game))ConsoleFiles(plan,games);else ArcadeFiles(plan,games);
   if(plan.Blocked!=null)return plan;Media(plan,games);if(personal){if(ConsoleLibrary.IsConsole(game))ConsolePersonal(plan,games);else ArcadePersonal(plan);}
   plan.Files=plan.Files.OrderBy(f=>f.Kind).ThenBy(f=>f.Path,StringComparer.CurrentCultureIgnoreCase).ToList();plan.Preserved=plan.Preserved.Distinct().ToList();return plan;

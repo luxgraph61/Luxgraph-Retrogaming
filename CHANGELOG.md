@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.0
+
+- Aggiornamenti su richiesta da Google Drive, con controllo del file e possibilità di interrompere il download.
+- Selezione multipla tramite spunte, Ctrl, Maiusc o tutti i risultati della ricerca. **La cancellazione è definitiva.** Controlla l’elenco dei file e lo spazio occupato prima di confermare. I salvataggi personali sono facoltativi e i file condivisi con giochi rimasti vengono protetti.
+- PS2 e Xbox 360. Corregge l’attivazione di XInput nelle installazioni da setup. In **Joypad PS2 / Xbox** puoi scegliere la porta e controllare la risposta dei comandi. La configurazione è stata verificata via software. La prova con il joypad fisico resta da completare.
+- Diagnostica PS2 per immagini CHD con intestazione non valida.
+
 ## 2.0.0 — 12/12/2026
 
 Selettore delle due visualizzazioni, preferenza persistente, mantenimento della selezione e visibilità della selezione al ridimensionamento. Versione 2.0.0 anche nei metadati degli eseguibili. Nuovo pacchetto di documentazione e distribuzione per GitHub.
