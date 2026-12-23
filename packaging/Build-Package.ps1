@@ -1,4 +1,4 @@
-param([string]$Version='2.1.0',[string]$Root=(Split-Path $PSScriptRoot -Parent))
+param([string]$Version='2.1.1',[string]$Root=(Split-Path $PSScriptRoot -Parent))
 $ErrorActionPreference='Stop'
 $ProgressPreference='SilentlyContinue'
 $root=[IO.Path]::GetFullPath($Root)
@@ -41,6 +41,7 @@ Put (Join-Path $root 'mame.exe') 'mame.exe'
 Tree 'bgfx' (Join-Path $root 'bgfx')
 Tree 'language' (Join-Path $root 'language')
 foreach($file in Get-ChildItem (Join-Path $root 'frontend') -Filter '*.cs' -File){Put $file.FullName ('Source\Frontend\'+$file.Name)}
+Put (Join-Path $root 'frontend\ArcadeNeon.ico') 'Source\Frontend\ArcadeNeon.ico'
 Put (Join-Path $root 'frontend\Build-Modern.ps1') 'Source\Frontend\Build-Modern.ps1'
 & (Join-Path $root 'frontend\Build-Modern.ps1') -OutputDirectory (Join-Path $stage 'frontend')
 Remove-Item -LiteralPath (Join-Path $stage 'frontend\modern-build.rsp')

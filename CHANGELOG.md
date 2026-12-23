@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.1 · Arcade Neon
+
+Arcade Neon porta il cabinato LX sul desktop, nel menu Start e nella finestra di Luxgraph. Entrambi gli installer hanno una nuova schermata di benvenuto. Se manca il collegamento sul desktop, seleziona la casella durante l’aggiornamento.
+
 ## 2.1.0
 
 - Aggiornamenti su richiesta da Google Drive, con controllo del file e possibilità di interrompere il download.

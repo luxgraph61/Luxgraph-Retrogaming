@@ -14,7 +14,7 @@ public static class RetroTheme {
  public static void PixelText(Graphics g,string text,int x,int y,int scale,Color color){using(var brush=new SolidBrush(color)){foreach(char c in text.ToUpperInvariant()){string glyph;if(glyphs.TryGetValue(c,out glyph)){string[] rows=glyph.Split('/');for(int row=0;row<7;row++)for(int col=0;col<5;col++)if(rows[row][col]=='1')g.FillRectangle(brush,x+col*scale,y+row*scale,scale,scale);}x+=6*scale;}}}
  public static void Invader(Graphics g,int x,int y,int scale,Color color){string[] rows={"00100000100","00010001000","00111111100","01101110110","11111111111","10111111101","10100000101","00011011000"};using(var brush=new SolidBrush(color))for(int row=0;row<rows.Length;row++)for(int col=0;col<rows[row].Length;col++)if(rows[row][col]=='1')g.FillRectangle(brush,x+col*scale,y+row*scale,scale,scale);}
  [DllImport("user32.dll")]static extern bool DestroyIcon(IntPtr icon);
- public static Icon CreateIcon(){using(var bitmap=new Bitmap(48,48)){using(var g=Graphics.FromImage(bitmap)){g.Clear(Background);Invader(g,7,12,3,Cyan);using(var brush=new SolidBrush(Pink))g.FillRectangle(brush,5,42,38,3);}IntPtr handle=bitmap.GetHicon();try{return (Icon)Icon.FromHandle(handle).Clone();}finally{DestroyIcon(handle);}}}
+ public static Icon CreateIcon(){using(var stream=typeof(RetroTheme).Assembly.GetManifestResourceStream("ArcadeNeon.ico"))using(var icon=new Icon(stream,48,48))return (Icon)icon.Clone();}
 }
 
 public sealed class RetroBackdrop:TableLayoutPanel {

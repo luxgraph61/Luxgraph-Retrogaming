@@ -1,8 +1,8 @@
 param(
  [Parameter(Mandatory=$true)][string]$Installer,
  [Parameter(Mandatory=$true)][string]$InstallerFileId,
- [string]$Version='2.1.0',
- [string]$Notes='Aggiornamenti Google Drive, cancellazione multipla dei giochi, comandi Xbox 360 per PS2 e diagnostica CHD.',
+ [string]$Version='2.1.1',
+ [string]$Notes='Arcade Neon: nuova icona LX sul desktop, nel menu Start e nella finestra. Installazione personalizzata e collegamento desktop opzionale.',
  [string]$Output=(Join-Path $PSScriptRoot '..\distribuzione\Aggiornamenti-Drive\luxgraph-update.json')
 )
 $ErrorActionPreference='Stop'

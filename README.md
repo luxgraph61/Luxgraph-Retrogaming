@@ -1,8 +1,12 @@
-# Luxgraph Retrogaming 2.1
+<img src='frontend/ArcadeNeon-preview.png' width='104' align='right' alt='Cabinato LX' />
+
+# Luxgraph Retrogaming 2.1.1 · Arcade Neon
+
+Arcade Neon porta il cabinato LX sul desktop, nel menu Start e nella finestra di Luxgraph. Entrambi gli installer hanno una nuova schermata di benvenuto. Se manca il collegamento sul desktop, seleziona la casella durante l’aggiornamento.
 
 Una sala giochi per Windows con un'unica interfaccia per MAME, console e home computer. Grafica fotografica in stile arcade, comandi da joypad, tastiera e mouse, copertine grandi, anteprime video e schede dei giochi.
 
-**Versione 2.1.0.** Il programma integra MAME e 20 profili di sistema. Il setup include cinque esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
+**Versione 2.1.1.** Il programma integra MAME e 20 profili di sistema. Il setup include cinque esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
 
 ![Luxgraph Retrogaming 2.0](docs/images/dashboard-2.0.0.png)
 
@@ -10,12 +14,12 @@ Una sala giochi per Windows con un'unica interfaccia per MAME, console e home co
 
 | Quale file serve? | Download per Windows 10/11 a 64 bit |
 |---|---|
-| Ho già installato la 2.0 con il setup | [Aggiornamento 2.1.0 · 2,3 MB](https://drive.google.com/file/d/1Rwni1C21pcXmlcgafp_APaSn8kMzHzAM/view) |
-| Installo Luxgraph per la prima volta | [Setup completo 2.1.0 · 351 MiB](https://drive.google.com/file/d/1iUfOoKu1xwvCGe0u0swg58KaH1sa4Qxk/view) |
+| Ho già installato la 2.0 o 2.1 con il setup | [Aggiornamento 2.1.1 · 3,0 MiB](https://drive.google.com/file/d/1KYoF2GjZVgvha8hUlplX-l9efF_0M9a2/view) |
+| Installo Luxgraph per la prima volta | [Setup completo 2.1.1 · 352 MiB](https://drive.google.com/file/d/1gt8PgRK9rufYXiuT8_kn3svbdiJY_tIi/view) |
 
-Chiudi Luxgraph e gli emulatori. Per aggiornare la 2.0 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
+Chiudi Luxgraph e gli emulatori. Per aggiornare la 2.0 o 2.1 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
 
-I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.1.0.txt).
+I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.1.1.txt).
 
 ### Novità della 2.1
 
@@ -70,7 +74,7 @@ Il catalogo **Nastri edicola C64** permette di consultare collana e numero e acc
 
 - [Installazione, aggiornamento e disinstallazione](docs/INSTALLAZIONE.md)
 - [Uso, controlli, importazione e problemi comuni](docs/USO.md)
-- [Note di rilascio 2.1](RELEASE-NOTES-2.1.0.md)
+- [Note di rilascio 2.1.1](RELEASE-NOTES-2.1.1.md)
 - [Changelog](CHANGELOG.md)
 - [Compilazione del frontend](docs/SVILUPPO.md)
 - [Componenti e sorgenti](docs/COMPONENTI.md)

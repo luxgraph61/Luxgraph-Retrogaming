@@ -1,4 +1,8 @@
-LUXGRAPH RETROGAMING 2.1.0
+LUXGRAPH RETROGAMING 2.1.1
+
+ARCADE NEON
+Nuova icona LX per desktop, menu Start, finestra e installer.
+Per aggiungere il collegamento mancante seleziona la casella durante il setup.
 
 AGGIORNAMENTI DEL PROGRAMMA
 Nel pannello a sinistra scegli Aggiornamenti programma e poi Verifica aggiornamenti.

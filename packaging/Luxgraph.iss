@@ -2,7 +2,7 @@
  #error "Passare /DStageDir con la cartella preparata da Build-Package.ps1"
 #endif
 #ifndef AppRelease
- #define AppRelease "2.1.0"
+ #define AppRelease "2.1.1"
 #endif
 [Setup]
 AppId={{70A16E5D-C7EC-4738-A944-11953F23E9D6}
@@ -22,6 +22,11 @@ Compression=lzma2/normal
 SolidCompression=yes
 DiskSpanning=no
 WizardStyle=modern
+DisableWelcomePage=no
+SetupIconFile=..\frontend\ArcadeNeon.ico
+WizardImageFile=NeonWizard.bmp
+WizardSmallImageFile=NeonSmall.bmp
+ChangesAssociations=yes
 WizardSizePercent=110
 SetupLogging=yes
 UninstallDisplayIcon={app}\frontend\ArcadeDesk.exe
@@ -56,8 +61,8 @@ Source: "{#StageDir}\emulators\Dolphin-x64\User\Config\*"; DestDir: "{app}\emula
 Source: "{#StageDir}\emulators\Supermodel\Config\Supermodel.ini"; DestDir: "{app}\emulators\Supermodel\Config"; Flags: onlyifdoesntexist uninsneveruninstall
 
 [Icons]
-Name: "{group}\Luxgraph Retrogaming"; Filename: "{app}\frontend\ArcadeDesk.exe"; WorkingDir: "{app}"
-Name: "{userdesktop}\Luxgraph Retrogaming"; Filename: "{app}\frontend\ArcadeDesk.exe"; WorkingDir: "{app}"; Tasks: desktopicon
+Name: "{group}\Luxgraph Retrogaming"; Filename: "{app}\frontend\ArcadeDesk.exe"; WorkingDir: "{app}"; IconFilename: "{app}\frontend\ArcadeDesk.exe"; IconIndex: 0
+Name: "{userdesktop}\Luxgraph Retrogaming"; Filename: "{app}\frontend\ArcadeDesk.exe"; WorkingDir: "{app}"; IconFilename: "{app}\frontend\ArcadeDesk.exe"; IconIndex: 0; Tasks: desktopicon
 Name: "{group}\Istruzioni"; Filename: "{app}\LEGGIMI.txt"
 
 [Run]
