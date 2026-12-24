@@ -2,7 +2,7 @@ LUXGRAPH RETROGAMING — COMPONENTI E PROVENIENZA
 
 Questa raccolta conserva le condizioni e i crediti dei singoli componenti.
 La loro inclusione non trasferisce diritti sui giochi commerciali o sui BIOS.
-Il setup 2.1.1 include solo i cinque esempi gratuiti descritti sotto.
+Il setup 2.1.2 include solo i cinque esempi gratuiti descritti sotto.
 Il backup ROM del 12/12/2026 è un archivio personale separato e non è incluso.
 Le licenze originali dei singoli componenti restano applicabili.
 

@@ -2,7 +2,7 @@
  #error "Passare /DStageDir con la cartella preparata da Build-Package.ps1"
 #endif
 #ifndef AppRelease
- #define AppRelease "2.1.1"
+ #define AppRelease "2.1.2"
 #endif
 [Setup]
 AppId={{70A16E5D-C7EC-4738-A944-11953F23E9D6}

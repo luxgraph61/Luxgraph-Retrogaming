@@ -1,11 +1,11 @@
-# Installazione 2.1.1
+# Installazione 2.1.2
 
 Arcade Neon porta il cabinato LX sul desktop, nel menu Start e nella finestra di Luxgraph. Entrambi gli installer hanno una nuova schermata di benvenuto. Se manca il collegamento sul desktop, seleziona la casella durante l’aggiornamento.
 
 ## Prima installazione
 
-1. Scarica il [setup completo dal README](../README.md#download-e-installazione) e confronta le [impronte SHA-256](../SHA256-2.1.1.txt).
-2. Esegui Luxgraph-Retrogaming-Setup-2.1.1.exe su Windows 10/11 x64.
+1. Scarica il [setup completo dal README](../README.md#download-e-installazione) e confronta le [impronte SHA-256](../SHA256-2.1.2.txt).
+2. Esegui Luxgraph-Retrogaming-Setup-2.1.2.exe su Windows 10/11 x64.
 3. Scegli una cartella in cui hai accesso in scrittura, diversa dalla raccolta originale C:\mame.
 4. Se mancano le librerie Microsoft Visual C++, il setup può proporre il componente originale Microsoft.
 5. Avvia Luxgraph dal menu Start o dal desktop. I cinque esempi e i loro media funzionano offline.
@@ -16,12 +16,12 @@ La configurazione del runtime e degli emulatori viene inizializzata rispetto all
 
 | Quale file serve? | Download per Windows 10/11 a 64 bit |
 |---|---|
-| Ho già installato la 2.0 o 2.1 con il setup | [Aggiornamento 2.1.1 · 3,0 MiB](https://drive.google.com/file/d/1KYoF2GjZVgvha8hUlplX-l9efF_0M9a2/view) |
-| Installo Luxgraph per la prima volta | [Setup completo 2.1.1 · 352 MiB](https://drive.google.com/file/d/1gt8PgRK9rufYXiuT8_kn3svbdiJY_tIi/view) |
+| Ho già installato la 2.0 o 2.1 con il setup | [Aggiornamento 2.1.2 · 3,0 MiB](https://drive.google.com/file/d/1mfGdZCZ977xxbwEmi36VxJd4Ga8CG7SG/view) |
+| Installo Luxgraph per la prima volta | [Setup completo 2.1.2 · 352 MiB](https://drive.google.com/file/d/15C7ovHxjl_ljFnaZ_kymTOV2pmNw6r-f/view) |
 
 Chiudi Luxgraph e gli emulatori. Per aggiornare la 2.0 o 2.1 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
 
-I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](../SHA256-2.1.1.txt).
+I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](../SHA256-2.1.2.txt).
 
 Chiudi dashboard ed emulatori. Se la vecchia cartella è stata creata da un precedente setup Luxgraph, usa la stessa destinazione. Il setup conserva i file personali esistenti e aggiunge gli esempi mancanti. Non installare il setup sopra una raccolta MAME originale priva del marcatore di questa distribuzione: il setup rifiuta tale destinazione.
 

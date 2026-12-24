@@ -1,4 +1,4 @@
-LUXGRAPH RETROGAMING 2.1.1 — EDIZIONE PULITA
+LUXGRAPH RETROGAMING 2.1.2 — EDIZIONE PULITA
 
 Installazione offline per Windows 10/11 a 64 bit. Scegli una cartella diversa
 dalla raccolta MAME originale. Il runtime .NET è privato e incluso.

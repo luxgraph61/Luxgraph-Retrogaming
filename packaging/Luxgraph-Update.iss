@@ -1,5 +1,5 @@
 #ifndef AppRelease
- #define AppRelease "2.1.1"
+ #define AppRelease "2.1.2"
 #endif
 #ifndef RootDir
  #error "Passare /DRootDir con la cartella del progetto"
@@ -68,7 +68,7 @@ begin
             FileExists(ExpandConstant('{app}\runtime\dotnet.exe')) and
             FileExists(ExpandConstant('{app}\emulators\PCSX2\pcsx2-qt.exe')) and
             GetVersionNumbers(ExpandConstant('{app}\frontend\ArcadeDesk.exe'), MS, LS);
-  if Result then Result := (MS >= $00020000) and (MS <= $00020001) and ((MS <> $00020001) or (LS <= $00010000));
+  if Result then Result := (MS >= $00020000) and (MS <= $00020001) and ((MS <> $00020001) or (LS <= $00020000));
 end;
 
 function MatchesRegisteredDirectory: Boolean;

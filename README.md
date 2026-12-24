@@ -1,12 +1,12 @@
 <img src='frontend/ArcadeNeon-preview.png' width='104' align='right' alt='Cabinato LX' />
 
-# Luxgraph Retrogaming 2.1.1 · Arcade Neon
+# Luxgraph Retrogaming 2.1.2 · Arcade Neon
 
-Arcade Neon porta il cabinato LX sul desktop, nel menu Start e nella finestra di Luxgraph. Entrambi gli installer hanno una nuova schermata di benvenuto. Se manca il collegamento sul desktop, seleziona la casella durante l’aggiornamento.
+La versione 2.1.2 riconosce le ROM già importate e permette di ordinare la libreria con un clic sulle colonne.
 
 Una sala giochi per Windows con un'unica interfaccia per MAME, console e home computer. Grafica fotografica in stile arcade, comandi da joypad, tastiera e mouse, copertine grandi, anteprime video e schede dei giochi.
 
-**Versione 2.1.1.** Il programma integra MAME e 20 profili di sistema. Il setup include cinque esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
+**Versione 2.1.2.** Il programma integra MAME e 20 profili di sistema. Il setup include cinque esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
 
 ![Luxgraph Retrogaming 2.0](docs/images/dashboard-2.0.0.png)
 
@@ -14,12 +14,20 @@ Una sala giochi per Windows con un'unica interfaccia per MAME, console e home co
 
 | Quale file serve? | Download per Windows 10/11 a 64 bit |
 |---|---|
-| Ho già installato la 2.0 o 2.1 con il setup | [Aggiornamento 2.1.1 · 3,0 MiB](https://drive.google.com/file/d/1KYoF2GjZVgvha8hUlplX-l9efF_0M9a2/view) |
-| Installo Luxgraph per la prima volta | [Setup completo 2.1.1 · 352 MiB](https://drive.google.com/file/d/1gt8PgRK9rufYXiuT8_kn3svbdiJY_tIi/view) |
+| Ho già installato la 2.0 o 2.1 con il setup | [Aggiornamento 2.1.2 · 3,0 MiB](https://drive.google.com/file/d/1mfGdZCZ977xxbwEmi36VxJd4Ga8CG7SG/view) |
+| Installo Luxgraph per la prima volta | [Setup completo 2.1.2 · 352 MiB](https://drive.google.com/file/d/15C7ovHxjl_ljFnaZ_kymTOV2pmNw6r-f/view) |
 
 Chiudi Luxgraph e gli emulatori. Per aggiornare la 2.0 o 2.1 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
 
-I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.1.1.txt).
+I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.1.2.txt).
+
+### Libreria e doppioni
+
+- **Importa giochi** confronta i file per console e formato. Una ROM singola identica viene saltata anche se ha un nome diverso. Due varianti con lo stesso nome e contenuti diversi restano distinte.
+- **Trova doppioni** confronta le ROM singole nei risultati visibili. Per ogni gruppo lascia deselezionato il percorso più corto e seleziona le altre copie. Playlist, descrittori e set arcade sono esclusi. La ricerca non cancella nulla.
+- **Elenco testuale** permette di ordinare per posizione in classifica (#), gioco, anno, genere e stato della ROM. Un secondo clic inverte il verso. La selezione segue i giochi anche quando cambiano riga.
+
+Controlla i percorsi prima di confermare una cancellazione definitiva. Per togliere un gioco dalla selezione usa Ctrl + clic.
 
 ### Novità della 2.1
 
@@ -74,7 +82,7 @@ Il catalogo **Nastri edicola C64** permette di consultare collana e numero e acc
 
 - [Installazione, aggiornamento e disinstallazione](docs/INSTALLAZIONE.md)
 - [Uso, controlli, importazione e problemi comuni](docs/USO.md)
-- [Note di rilascio 2.1.1](RELEASE-NOTES-2.1.1.md)
+- [Note di rilascio 2.1.2](RELEASE-NOTES-2.1.2.md)
 - [Changelog](CHANGELOG.md)
 - [Compilazione del frontend](docs/SVILUPPO.md)
 - [Componenti e sorgenti](docs/COMPONENTI.md)

@@ -37,3 +37,14 @@ Apri Nastri edicola C64, scegli collana e numero e consulta i programmi disponib
 - Selezione multipla tramite spunte, Ctrl, Maiusc o tutti i risultati della ricerca. **La cancellazione è definitiva.** Controlla l’elenco dei file e lo spazio occupato prima di confermare. I salvataggi personali sono facoltativi e i file condivisi con giochi rimasti vengono protetti.
 - PS2 e Xbox 360. Corregge l’attivazione di XInput nelle installazioni da setup. In **Joypad PS2 / Xbox** puoi scegliere la porta e controllare la risposta dei comandi. La configurazione è stata verificata via software. La prova con il joypad fisico resta da completare.
 - Diagnostica PS2 per immagini CHD con intestazione non valida.
+
+
+## Versione 2.1.2
+
+### Libreria e doppioni
+
+- **Importa giochi** confronta i file per console e formato. Una ROM singola identica viene saltata anche se ha un nome diverso. Due varianti con lo stesso nome e contenuti diversi restano distinte.
+- **Trova doppioni** confronta le ROM singole nei risultati visibili. Per ogni gruppo lascia deselezionato il percorso più corto e seleziona le altre copie. Playlist, descrittori e set arcade sono esclusi. La ricerca non cancella nulla.
+- **Elenco testuale** permette di ordinare per posizione in classifica (#), gioco, anno, genere e stato della ROM. Un secondo clic inverte il verso. La selezione segue i giochi anche quando cambiano riga.
+
+Controlla i percorsi prima di confermare una cancellazione definitiva. Per togliere un gioco dalla selezione usa Ctrl + clic.

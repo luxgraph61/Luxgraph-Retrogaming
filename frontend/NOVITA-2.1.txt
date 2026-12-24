@@ -1,4 +1,13 @@
-LUXGRAPH RETROGAMING 2.1.1
+LUXGRAPH RETROGAMING 2.1.2
+
+LIBRERIA 2.1.2
+Nella vista testuale fai clic su #, Gioco, Anno, Genere o ROM per ordinare.
+Un altro clic inverte il verso. ROM ordina per stato. I giochi selezionati
+rimangono selezionati anche dopo il riordino.
+Importa giochi salta le copie identiche dello stesso formato e sistema.
+Trova doppioni confronta le ROM singole nei risultati visibili e seleziona
+le copie in eccesso. Controlla i percorsi prima di confermare la rimozione.
+Playlist e set arcade sono esclusi dalla ricerca.
 
 ARCADE NEON
 Nuova icona LX per desktop, menu Start, finestra e installer.

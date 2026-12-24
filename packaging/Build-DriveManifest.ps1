@@ -1,8 +1,8 @@
 param(
  [Parameter(Mandatory=$true)][string]$Installer,
  [Parameter(Mandatory=$true)][string]$InstallerFileId,
- [string]$Version='2.1.1',
- [string]$Notes='Arcade Neon: nuova icona LX sul desktop, nel menu Start e nella finestra. Installazione personalizzata e collegamento desktop opzionale.',
+ [string]$Version='2.1.2',
+ [string]$Notes='Controllo doppioni durante la copia, ricerca copie e ordinamento per colonna nella vista testuale.',
  [string]$Output=(Join-Path $PSScriptRoot '..\distribuzione\Aggiornamenti-Drive\luxgraph-update.json')
 )
 $ErrorActionPreference='Stop'

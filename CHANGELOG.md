@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.2
+
+### Libreria e doppioni
+
+- **Importa giochi** confronta i file per console e formato. Una ROM singola identica viene saltata anche se ha un nome diverso. Due varianti con lo stesso nome e contenuti diversi restano distinte.
+- **Trova doppioni** confronta le ROM singole nei risultati visibili. Per ogni gruppo lascia deselezionato il percorso più corto e seleziona le altre copie. Playlist, descrittori e set arcade sono esclusi. La ricerca non cancella nulla.
+- **Elenco testuale** permette di ordinare per posizione in classifica (#), gioco, anno, genere e stato della ROM. Un secondo clic inverte il verso. La selezione segue i giochi anche quando cambiano riga.
+
+Controlla i percorsi prima di confermare una cancellazione definitiva. Per togliere un gioco dalla selezione usa Ctrl + clic.
+
 ## 2.1.1 · Arcade Neon
 
 Arcade Neon porta il cabinato LX sul desktop, nel menu Start e nella finestra di Luxgraph. Entrambi gli installer hanno una nuova schermata di benvenuto. Se manca il collegamento sul desktop, seleziona la casella durante l’aggiornamento.
