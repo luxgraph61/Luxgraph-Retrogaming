@@ -1,5 +1,5 @@
 #ifndef AppRelease
- #define AppRelease "2.1.2"
+ #define AppRelease "2.2.0"
 #endif
 #ifndef RootDir
  #error "Passare /DRootDir con la cartella del progetto"
@@ -36,6 +36,28 @@ InfoBeforeFile={#RootDir}\frontend\NOVITA-2.1.txt
 Name: "italian"; MessagesFile: "compiler:Languages\Italian.isl"
 
 [Files]
+Source: "{#RootDir}\packaging\downloads\Orbit Gate.zip"; DestDir: "{app}\console-roms\dos"; DestName: "Orbit Gate.zip"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\orbit\cover.png"; DestDir: "{app}\frontend\media\games\console_dos_eaf94312e0bd"; DestName: "cover.png"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\orbit\screenshot.png"; DestDir: "{app}\frontend\media\games\console_dos_eaf94312e0bd"; DestName: "screenshot.png"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\orbit\title.png"; DestDir: "{app}\frontend\media\games\console_dos_eaf94312e0bd"; DestName: "title.png"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\orbit\extra-1.png"; DestDir: "{app}\frontend\media\games\console_dos_eaf94312e0bd"; DestName: "extra-1.png"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\orbit\provenance.json"; DestDir: "{app}\frontend\media\games\console_dos_eaf94312e0bd"; DestName: "provenance.json"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\orbit\preview.mp4"; DestDir: "{app}\frontend\media\videos"; DestName: "console_dos_eaf94312e0bd.mp4"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\downloads\Diamond Rain.zip"; DestDir: "{app}\console-roms\dos"; DestName: "Diamond Rain.zip"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\rain\cover.png"; DestDir: "{app}\frontend\media\games\console_dos_9380f31cdc78"; DestName: "cover.png"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\rain\screenshot.png"; DestDir: "{app}\frontend\media\games\console_dos_9380f31cdc78"; DestName: "screenshot.png"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\rain\title.png"; DestDir: "{app}\frontend\media\games\console_dos_9380f31cdc78"; DestName: "title.png"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\rain\extra-1.png"; DestDir: "{app}\frontend\media\games\console_dos_9380f31cdc78"; DestName: "extra-1.png"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\rain\provenance.json"; DestDir: "{app}\frontend\media\games\console_dos_9380f31cdc78"; DestName: "provenance.json"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\packaging\demo-media\rain\preview.mp4"; DestDir: "{app}\frontend\media\videos"; DestName: "console_dos_9380f31cdc78.mp4"; Flags: onlyifdoesntexist
+Source: "{#RootDir}\frontend\dos-games.json"; DestDir: "{app}\frontend"; DestName: "dos-games.json"; Flags: ignoreversion
+Source: "{#RootDir}\frontend\assets\luxgraph-dos.png"; DestDir: "{app}\frontend\assets"; DestName: "luxgraph-dos.png"; Flags: ignoreversion
+Source: "{#RootDir}\emulators\RetroArch-Win64\cores\dosbox_pure_libretro.dll"; DestDir: "{app}\emulators\RetroArch-Win64\cores"; DestName: "dosbox_pure_libretro.dll"; Flags: ignoreversion
+Source: "{#RootDir}\emulators\RetroArch-Win64\info\dosbox_pure_libretro.info"; DestDir: "{app}\emulators\RetroArch-Win64\info"; DestName: "dosbox_pure_libretro.info"; Flags: ignoreversion
+Source: "{#RootDir}\packaging\dos\arcade.asm"; DestDir: "{app}\Source\Games\DOS"; DestName: "arcade.asm"; Flags: ignoreversion
+Source: "{#RootDir}\packaging\dos\LICENSE.txt"; DestDir: "{app}\Source\Games\DOS"; DestName: "LICENSE.txt"; Flags: ignoreversion
+Source: "{#RootDir}\packaging\dos\COPYING.txt"; DestDir: "{app}\Licenses\DOSBox-Pure"; DestName: "COPYING.txt"; Flags: ignoreversion
+Source: "{#RootDir}\packaging\dos\source.zip"; DestDir: "{app}\Source\Cores"; DestName: "dosbox-pure-source.zip"; Flags: ignoreversion
 Source: "{#RootDir}\frontend\ArcadeDesk.exe"; DestDir: "{app}\frontend"; Flags: ignoreversion
 Source: "{#RootDir}\frontend\ArcadeDesk.dll"; DestDir: "{app}\frontend"; Flags: ignoreversion
 Source: "{#RootDir}\frontend\ArcadeDesk.runtimeconfig.json"; DestDir: "{app}\frontend"; Flags: ignoreversion
@@ -68,7 +90,7 @@ begin
             FileExists(ExpandConstant('{app}\runtime\dotnet.exe')) and
             FileExists(ExpandConstant('{app}\emulators\PCSX2\pcsx2-qt.exe')) and
             GetVersionNumbers(ExpandConstant('{app}\frontend\ArcadeDesk.exe'), MS, LS);
-  if Result then Result := (MS >= $00020000) and (MS <= $00020001) and ((MS <> $00020001) or (LS <= $00020000));
+  if Result then Result := (MS >= $00020000) and (MS <= $00020002) and ((MS <> $00020002) or (LS = 0));
 end;
 
 function MatchesRegisteredDirectory: Boolean;

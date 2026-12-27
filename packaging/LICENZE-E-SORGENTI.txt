@@ -2,7 +2,7 @@ LUXGRAPH RETROGAMING — COMPONENTI E PROVENIENZA
 
 Questa raccolta conserva le condizioni e i crediti dei singoli componenti.
 La loro inclusione non trasferisce diritti sui giochi commerciali o sui BIOS.
-Il setup 2.1.2 include solo i cinque esempi gratuiti descritti sotto.
+Il setup 2.2.0 include solo i cinque esempi gratuiti descritti sotto.
 Il backup ROM del 12/12/2026 è un archivio personale separato e non è incluso.
 Le licenze originali dei singoli componenti restano applicabili.
 
@@ -62,7 +62,12 @@ https://github.com/notimetoplay/spectral-dungeons
 Sorgenti, patch e ricette in Source/Games; licenze in Licenses/Games.
 Asset Spectrum generato: frontend/assets/GRAFICA-SPECTRUM.txt.
 
-Immagini e video degli esempi sono catture locali dei cinque giochi sopra
+Orbit Gate e Diamond Rain (MIT), codice e licenza in Source/Games/DOS.
+Foto PC DOS generata per Luxgraph. DOSBox Pure (GPLv2 o successiva)
+https://codeberg.org/schelling/dosbox-pure
+Licenses/DOSBox-Pure/COPYING.txt e Source/Cores/dosbox-pure-source.zip
+
+Immagini e video degli esempi sono catture locali dei sette giochi sopra
 elencati, con i rispettivi crediti e licenze. Le immagini di presentazione
 usano schermate del titolo, senza copertine commerciali scaricate da terzi.
 Non sono inclusi i giochi e i media della raccolta personale C64/arcade.

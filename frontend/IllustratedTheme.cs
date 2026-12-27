@@ -6,14 +6,14 @@ using System.Linq;
 using System.Windows.Forms;
 
 public static class ArcadeScene {
- static Image room,hardware,spectrum;static bool loaded;static readonly object imageLock=new object();
+ static Image room,hardware,spectrum,dos;static bool loaded;static readonly object imageLock=new object();
  static readonly string[] photoIds={"mame","nes","snes","megadrive","ps1","ps2","dreamcast","gamecube","c64","amiga","n64","mastersystem","pce","atari2600","fbneo","model2","model3","naomi","naomi2","atomiswave"};
  public static Image Room{get{Load();return room;}}
  public static Image Hardware{get{Load();return hardware;}}
- static void Load(){lock(imageLock){if(loaded)return;room=Read("luxgraph-room-photo-v1.png");hardware=Read("luxgraph-hardware-photo-v1.png");spectrum=Read("luxgraph-spectrum-photo-v1.png");loaded=true;}}
- public static bool HasPhotograph(string system){Load();return system=="spectrum"?spectrum!=null:hardware!=null&&Array.IndexOf(photoIds,system)>=0;}
+ static void Load(){lock(imageLock){if(loaded)return;room=Read("luxgraph-room-photo-v1.png");hardware=Read("luxgraph-hardware-photo-v1.png");dos=Read("luxgraph-dos.png");spectrum=Read("luxgraph-spectrum-photo-v1.png");loaded=true;}}
+ public static bool HasPhotograph(string system){Load();return system=="dos"?dos!=null:system=="spectrum"?spectrum!=null:hardware!=null&&Array.IndexOf(photoIds,system)>=0;}
  public static bool DrawHardwarePhoto(Graphics graphics,Rectangle bounds,string system){
-  Load();if(system=="spectrum"&&spectrum!=null){lock(imageLock){double fit=Math.Min((double)bounds.Width/spectrum.Width,(double)bounds.Height/spectrum.Height);int w=Math.Max(1,(int)(spectrum.Width*fit)),h=Math.Max(1,(int)(spectrum.Height*fit));graphics.InterpolationMode=InterpolationMode.HighQualityBicubic;graphics.DrawImage(spectrum,new Rectangle(bounds.X+(bounds.Width-w)/2,bounds.Y+(bounds.Height-h)/2,w,h));}return true;}int index=Array.IndexOf(photoIds,system);if(hardware==null||index<0)return false;
+  Load();var special=system=="dos"?dos:system=="spectrum"?spectrum:null;if(special!=null){lock(imageLock){double fit=Math.Min((double)bounds.Width/special.Width,(double)bounds.Height/special.Height);int w=Math.Max(1,(int)(special.Width*fit)),h=Math.Max(1,(int)(special.Height*fit));graphics.InterpolationMode=InterpolationMode.HighQualityBicubic;graphics.DrawImage(special,new Rectangle(bounds.X+(bounds.Width-w)/2,bounds.Y+(bounds.Height-h)/2,w,h));}return true;}int index=Array.IndexOf(photoIds,system);if(hardware==null||index<0)return false;
   lock(imageLock){
    int left=(index%5)*hardware.Width/5,right=(index%5+1)*hardware.Width/5;
    int top=(index/5)*hardware.Height/4,bottom=(index/5+1)*hardware.Height/4;

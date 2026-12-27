@@ -22,7 +22,7 @@ public partial class ArcadeDesk {
    if(list.Columns[i].Text!=label)list.Columns[i].Text=label;
   }
   bool rank=mode==1||mode==6;
-  var ranking=rank?(chart??Discovery.Charts.FirstOrDefault(c=>c.Ranked)):chart;
+  var ranking=chart??(systemPicker.Text=="Sinclair ZX Spectrum"?Discovery.ChartFor(SpectrumTop.Name):rank?Discovery.Charts.FirstOrDefault(c=>c.Ranked):null);
   viewCache.Reset(items,ranking,accent);
   var strings=StringComparer.CurrentCultureIgnoreCase;
   IOrderedEnumerable<Game> result;

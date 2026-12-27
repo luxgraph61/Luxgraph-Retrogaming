@@ -1,4 +1,13 @@
-LUXGRAPH RETROGAMING 2.1.2
+LUXGRAPH RETROGAMING 2.2.0
+
+PC DOS E TOP 50 ZX SPECTRUM
+PC DOS usa DOSBox Pure senza BIOS esterno. Importa uno ZIP per gioco con
+programma e dati insieme. Per Orbit Gate e Diamond Rain usa le frecce
+sinistra e destra. Invio ricomincia. Blocc Scorr libera la tastiera,
+poi F11 apre il menu e F10 esce.
+Top 50 ZX Spectrum apre la selezione editoriale completa basata su Your
+Sinclair e GamesRadar+. Mostra i presenti filtra i titoli riconosciuti
+dal nome del file o dalla scheda. Le varianti condividono la posizione.
 
 LIBRERIA 2.1.2
 Nella vista testuale fai clic su #, Gioco, Anno, Genere o ROM per ordinare.

@@ -1,4 +1,4 @@
-param([string]$Version='2.1.2',[string]$Root=(Split-Path $PSScriptRoot -Parent))
+param([string]$Version='2.2.0',[string]$Root=(Split-Path $PSScriptRoot -Parent))
 $ErrorActionPreference='Stop'
 $ProgressPreference='SilentlyContinue'
 $root=[IO.Path]::GetFullPath($Root)
@@ -91,6 +91,12 @@ Json 'frontend\media-tools.json' @{FFmpeg='emulators/ffmpeg/ffmpeg.exe'}
 [IO.Compression.ZipFile]::ExtractToDirectory((Join-Path $downloads 'dotnet-runtime.zip'),(Join-Path $stage 'runtime'),$true)
 [IO.Compression.ZipFile]::ExtractToDirectory((Join-Path $downloads 'windowsdesktop-runtime.zip'),(Join-Path $stage 'runtime'),$true)
 
+Put (Join-Path $root 'frontend\dos-games.json') 'frontend\dos-games.json'
+Put (Join-Path $root 'frontend\assets\luxgraph-dos.png') 'frontend\assets\luxgraph-dos.png'
+Put (Join-Path $root 'packaging\dos\arcade.asm') 'Source\Games\DOS\arcade.asm'
+Put (Join-Path $root 'packaging\dos\LICENSE.txt') 'Source\Games\DOS\LICENSE.txt'
+Put (Join-Path $root 'packaging\dos\COPYING.txt') 'Licenses\DOSBox-Pure\COPYING.txt'
+Put (Join-Path $root 'packaging\dos\source.zip') 'Source\Cores\dosbox-pure-source.zip'
 $games=@(
  @{File='console-roms/megadrive/Miniplanets Remix.bin';Title='Miniplanets Remix';Year='2022';Maker='Javier Degirolmo (Sik)';Players=1;Genre='Platform';Description='Esplora piccoli pianeti tridimensionali e salva i figli di Qisha. Gioco di Javier Degirolmo (Sik), versione REMIX REV04.';Source='https://github.com/sikthehedgehog/miniplanets';License='Zlib, copyright Javier Degirolmo. Licenza originale in Licenses.'},
  @{File='console-roms/megadrive/Project MD.bin';Title='Project MD';Year='2012';Maker='Javier Degirolmo (Sik)';Players=1;Genre='Platform / azione';Description='Un platform di azione per Mega Drive, di Javier Degirolmo (Sik). Versione del 29 aprile 2012.';Source='https://github.com/sikthehedgehog/projectmd';License='GPLv3. Licenza e sorgente completo del repository inclusi.'},
@@ -98,11 +104,12 @@ $games=@(
 )
 $games+=@(Get-Content (Join-Path $work 'spectrum-games.json') -Raw | ConvertFrom-Json)
 $examples=@()
+$games+=@(Get-Content (Join-Path $root 'frontend/dos-games.json') -Raw | ConvertFrom-Json)
 foreach($game in $games){
  Put (Join-Path $downloads ([IO.Path]::GetFileName($game.File))) $game.File
  if(-not $game.Instructions){$game.Instructions=if($game.Title -eq 'Snake64'){'Il gioco parte automaticamente. Usa il joystick sulla porta 2 oppure Z per girare a sinistra e / per girare a destra rispetto alla testa. Invio o Fire alterna pausa e ripresa. Blocc Scorr disattiva il focus; poi F11 apre il menu e F10 esce.'}else{'Invio o Start avvia. Frecce o levetta per muoversi; Z/X/A/S per le azioni. F1 apre il menu RetroArch, Esc o Select + Start torna alla dashboard.'}}
  $system=$game.File.Split('/')[1]
- $slug=switch($game.Title){'Miniplanets Remix'{'miniplanets'} 'Project MD'{'projectmd'} 'Snake64'{'snake64'} 'Glulander'{'glulander'} 'Escape from Cnossus'{'cnossus'}}
+ $slug=switch($game.Title){'Orbit Gate'{'orbit'} 'Diamond Rain'{'rain'} 'Miniplanets Remix'{'miniplanets'} 'Project MD'{'projectmd'} 'Snake64'{'snake64'} 'Glulander'{'glulander'} 'Escape from Cnossus'{'cnossus'}}
  $hash=[Security.Cryptography.SHA256]::Create()
  try{$digest=$hash.ComputeHash([Text.Encoding]::UTF8.GetBytes($game.File.ToLowerInvariant()));$id='console_'+$system+'_'+([BitConverter]::ToString($digest).Replace('-','').Substring(0,12).ToLowerInvariant())}finally{$hash.Dispose()}
  $assetFolder=Join-Path $work ('demo-media\'+$slug)

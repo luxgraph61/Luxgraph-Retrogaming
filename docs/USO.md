@@ -48,3 +48,18 @@ Apri Nastri edicola C64, scegli collana e numero e consulta i programmi disponib
 - **Elenco testuale** permette di ordinare per posizione in classifica (#), gioco, anno, genere e stato della ROM. Un secondo clic inverte il verso. La selezione segue i giochi anche quando cambiano riga.
 
 Controlla i percorsi prima di confermare una cancellazione definitiva. Per togliere un gioco dalla selezione usa Ctrl + clic.
+
+
+## Versione 2.2.0
+
+### PC DOS
+
+Scegli **PC DOS** nella barra dei sistemi. DOSBox Pure funziona senza BIOS esterno. **Orbit Gate** e **Diamond Rain** sono due giochi originali inclusi con codice sorgente, immagini e anteprime. Usa le frecce sinistra e destra e premi Invio per ricominciare. Blocc Scorr libera la tastiera, poi F11 apre il menu e F10 esce.
+
+Per aggiungere un gioco importa un singolo ZIP con programma e dati insieme oppure copialo in `console-roms/dos`. Puoi usare anche DOSZ, ISO, CHD, IMG e IMA. Se appare il menu di DOSBox Pure scegli il programma di avvio e premi Invio. Alcuni dischi richiedono installazione.
+
+### Top 50 ZX Spectrum
+
+Il pulsante **Top 50 ZX Spectrum** mostra tutti i titoli, il genere e le versioni trovate. Doppio clic per ritrovare un gioco in libreria. **Mostra i presenti** filtra la raccolta mantenendo i numeri originali. Se un titolo manca verifica il nome del file o della scheda.
+
+Classifica editoriale Luxgraph ispirata alle due liste di [Your Sinclair](https://worldofspectrum.net/archive/top-100/) e a [GamesRadar+](https://www.gamesradar.com/best-spectrum-games/). Le ROM della classifica non sono incluse.

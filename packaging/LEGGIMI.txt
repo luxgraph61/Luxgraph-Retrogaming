@@ -1,4 +1,4 @@
-LUXGRAPH RETROGAMING 2.1.2 — EDIZIONE PULITA
+LUXGRAPH RETROGAMING 2.2.0 — EDIZIONE PULITA
 
 Installazione offline per Windows 10/11 a 64 bit. Scegli una cartella diversa
 dalla raccolta MAME originale. Il runtime .NET è privato e incluso.
@@ -7,17 +7,27 @@ Sono inclusi la dashboard fotografica Luxgraph, MAME, RetroArch con i soli core
 dei sistemi visibili, PCSX2, Dolphin, Supermodel, riproduzione e creazione video.
 Non sono inclusi i sistemi portatili rimossi dalla dashboard.
 
+PC DOS E TOP 50 ZX SPECTRUM
+PC DOS usa DOSBox Pure senza BIOS esterno. Importa uno ZIP per gioco con
+programma e dati insieme. Per Orbit Gate e Diamond Rain usa le frecce
+sinistra e destra. Invio ricomincia. Blocc Scorr libera la tastiera,
+poi F11 apre il menu e F10 esce.
+Top 50 ZX Spectrum apre la selezione editoriale completa basata su Your
+Sinclair e GamesRadar+. Mostra i presenti filtra i titoli riconosciuti
+dal nome del file o dalla scheda. Le varianti condividono la posizione.
+
 GIOCHI GRATUITI INCLUSI
 Miniplanets Remix REV04, di Javier Degirolmo (Sik), per Mega Drive.
 Project MD (2012-04-29), di Javier Degirolmo (Sik), per Mega Drive.
 Snake64, di David R. Van Wagner (2025), per Commodore 64.
 Glulander (GPLv3) ed Escape from Cnossus (MIT/CC0), per ZX Spectrum.
+Orbit Gate e Diamond Rain, originali Luxgraph per PC DOS (MIT).
 Guida specifica: frontend/SPECTRUM.txt.
 Ogni esempio comprende immagine di presentazione, screenshot, galleria e
 anteprima MP4 registrata localmente. Sono disponibili senza Internet.
 Licenze originali in Licenses/Games; sorgenti di Project MD e Snake64 in
 Source/Games. Gli screenshot di presentazione non sono confezioni originali.
-Gli autori dei giochi non sono gli autori di Luxgraph Retrogaming.
+Gli altri giochi appartengono ai rispettivi autori.
 
 VERSIONE 2.0.0 — 12/12/2026
 Visualizzazione selezionabile: Icone e copertine oppure Elenco testuale veloce.

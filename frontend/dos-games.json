@@ -1,0 +1,26 @@
+[
+  {
+    "File": "console-roms/dos/Orbit Gate.zip",
+    "Title": "Orbit Gate",
+    "Description": "Pilota una navetta attraverso i varchi delle barriere in discesa. Ogni urto costa una vita.",
+    "Year": "2026",
+    "Maker": "Luxgraph",
+    "Genre": "Arcade",
+    "Players": 1,
+    "Instructions": "Usa le frecce sinistra e destra. Invio per ricominciare. Disattiva il focus con Blocc Scorr e premi F10 per uscire.",
+    "Source": "https://github.com/luxgraph61/Luxgraph-Retrogaming",
+    "License": "MIT"
+  },
+  {
+    "File": "console-roms/dos/Diamond Rain.zip",
+    "Title": "Diamond Rain",
+    "Description": "Muovi il raccoglitore sotto i diamanti gialli. Se ne lasci cadere tre, la partita finisce.",
+    "Year": "2026",
+    "Maker": "Luxgraph",
+    "Genre": "Arcade",
+    "Players": 1,
+    "Instructions": "Usa le frecce sinistra e destra. Invio per ricominciare. Disattiva il focus con Blocc Scorr e premi F10 per uscire.",
+    "Source": "https://github.com/luxgraph61/Luxgraph-Retrogaming",
+    "License": "MIT"
+  }
+]

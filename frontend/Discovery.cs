@@ -10,7 +10,7 @@ public static class Discovery {
  static Dictionary<string,string> genres=new Dictionary<string,string>(StringComparer.OrdinalIgnoreCase);
  static Dictionary<string,Game> games;
  public static void Load(){
-  Charts=Store.Read("rankings.json",new List<Chart>());games=Store.Games.ToDictionary(g=>g.Id,StringComparer.OrdinalIgnoreCase);genres.Clear();
+  Charts=Store.Read("rankings.json",new List<Chart>());Charts.Add(SpectrumTop.Make());games=Store.Games.ToDictionary(g=>g.Id,StringComparer.OrdinalIgnoreCase);genres.Clear();
   string path=Store.PathIn("folders/Genre.ini");if(!File.Exists(path))return;string current="";
   foreach(string raw in File.ReadLines(path)){string s=raw.Trim();if(s.StartsWith("[")&&s.EndsWith("]")){current=s.Substring(1,s.Length-2);continue;}if(s.Length>0&&!s.Contains(" ")&&!s.StartsWith(";")&&!s.StartsWith("#")&&current!="ROOT_FOLDER"&&current!="FOLDER_SETTINGS")genres[s]=Translate(current);}
   foreach(var g in Store.Games){string value;string family=Family(g);if(genres.TryGetValue(g.Id,out value)&&!genres.ContainsKey(family))genres[family]=value;}
@@ -28,5 +28,5 @@ public static class Discovery {
   if(s=="Pinball")return "Flipper";if(s=="Music")return "Musicali";if(s=="Quiz")return "Quiz";if(s=="Gambling")return "Casino";if(s=="Expose")return "Puzzle / scopri immagine";return "Altri / non classificati";
  }
  public static Chart ChartFor(string name){return Charts.FirstOrDefault(c=>c.Name==name);}
- public static ChartEntry Entry(Chart c,Game g){if(c==null)return null;string family=Family(g);return c.Entries.FirstOrDefault(e=>e.Id==g.Id||e.Id==family);}
+ public static ChartEntry Entry(Chart c,Game g){if(c==null)return null;if(c.Name==SpectrumTop.Name)return SpectrumTop.Entry(g);string family=Family(g);return c.Entries.FirstOrDefault(e=>e.Id==g.Id||e.Id==family);}
 }

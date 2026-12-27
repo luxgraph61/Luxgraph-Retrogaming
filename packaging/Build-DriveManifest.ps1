@@ -1,8 +1,8 @@
 param(
  [Parameter(Mandatory=$true)][string]$Installer,
  [Parameter(Mandatory=$true)][string]$InstallerFileId,
- [string]$Version='2.1.2',
- [string]$Notes='Controllo doppioni durante la copia, ricerca copie e ordinamento per colonna nella vista testuale.',
+ [string]$Version='2.2.0',
+ [string]$Notes='PC DOS con DOSBox Pure, Orbit Gate e Diamond Rain. Top 50 ZX Spectrum con filtro dei giochi presenti.',
  [string]$Output=(Join-Path $PSScriptRoot '..\distribuzione\Aggiornamenti-Drive\luxgraph-update.json')
 )
 $ErrorActionPreference='Stop'
