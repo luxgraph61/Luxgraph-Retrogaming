@@ -63,3 +63,8 @@ Per aggiungere un gioco importa un singolo ZIP con programma e dati insieme oppu
 Il pulsante **Top 50 ZX Spectrum** mostra tutti i titoli, il genere e le versioni trovate. Doppio clic per ritrovare un gioco in libreria. **Mostra i presenti** filtra la raccolta mantenendo i numeri originali. Se un titolo manca verifica il nome del file o della scheda.
 
 Classifica editoriale Luxgraph ispirata alle due liste di [Your Sinclair](https://worldofspectrum.net/archive/top-100/) e a [GamesRadar+](https://www.gamesradar.com/best-spectrum-games/). Le ROM della classifica non sono incluse.
+
+
+## Video PC DOS dalla 2.2.1
+
+La versione 2.2.1 corregge il taglio del bordo inferiore nei giochi PC DOS. La navetta di Orbit Gate, il raccoglitore di Diamond Rain e le istruzioni restano visibili. Il profilo video è dedicato a DOSBox Pure. Non è necessario reimportare i giochi. Su un monitor 1920 × 1080 i due giochi occupano 1728 × 1080 pixel a schermo intero. Le bande ai lati mantengono le proporzioni. In finestra la dimensione massima impostata è 1280 × 800.

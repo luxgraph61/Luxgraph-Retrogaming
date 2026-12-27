@@ -1,8 +1,8 @@
 param(
  [Parameter(Mandatory=$true)][string]$Installer,
  [Parameter(Mandatory=$true)][string]$InstallerFileId,
- [string]$Version='2.2.0',
- [string]$Notes='PC DOS con DOSBox Pure, Orbit Gate e Diamond Rain. Top 50 ZX Spectrum con filtro dei giochi presenti.',
+ [string]$Version='2.2.1',
+ [string]$Notes='PC DOS: immagine intera in finestra e a schermo intero. La navetta di Orbit Gate e il raccoglitore di Diamond Rain restano visibili.',
  [string]$Output=(Join-Path $PSScriptRoot '..\distribuzione\Aggiornamenti-Drive\luxgraph-update.json')
 )
 $ErrorActionPreference='Stop'

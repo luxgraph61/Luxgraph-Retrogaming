@@ -1,4 +1,4 @@
-param([string]$Version='2.2.0',[string]$Root=(Split-Path $PSScriptRoot -Parent))
+param([string]$Version='2.2.1',[string]$Root=(Split-Path $PSScriptRoot -Parent))
 $ErrorActionPreference='Stop'
 $ProgressPreference='SilentlyContinue'
 $root=[IO.Path]::GetFullPath($Root)
@@ -27,7 +27,7 @@ function Text([string]$relative,[string]$value){
 }
 function Json([string]$relative,$value){Text $relative ($value | ConvertTo-Json -Depth 15)}
 
-foreach($name in @('ArcadeDesk.exe','ArcadeDesk.dll','ArcadeDesk.runtimeconfig.json','rankings.json','update-source.json','console-emulator-sources.json','retroarch.cfg','retroarch-core-options.cfg','console-xinput.cfg','console-3d.cfg','analog-console-input.cfg','computer-input.cfg','computer-core-options.cfg','amiga-input.cfg','c64-input.cfg','spectrum-input.cfg','arcade-input.cfg','flycast-arcade.cfg','flycast-arcade.opt','console-recording.cfg','console-recording-display.cfg','console-recording-snes.cfg')){Put (Join-Path $root ('frontend\'+$name)) ('frontend\'+$name)}
+foreach($name in @('ArcadeDesk.exe','ArcadeDesk.dll','ArcadeDesk.runtimeconfig.json','rankings.json','update-source.json','console-emulator-sources.json','retroarch.cfg','retroarch-core-options.cfg','console-xinput.cfg','console-3d.cfg','analog-console-input.cfg','computer-input.cfg','dos-video.cfg','computer-core-options.cfg','amiga-input.cfg','c64-input.cfg','spectrum-input.cfg','arcade-input.cfg','flycast-arcade.cfg','flycast-arcade.opt','console-recording.cfg','console-recording-display.cfg','console-recording-snes.cfg')){Put (Join-Path $root ('frontend\'+$name)) ('frontend\'+$name)}
 foreach($name in @('luxgraph-room-photo-v1.png','luxgraph-hardware-photo-v1.png','luxgraph-spectrum-photo-v1.png','GRAFICA-FOTOGRAFICA.txt','GRAFICA-SPECTRUM.txt')){Put (Join-Path $root ('frontend\assets\'+$name)) ('frontend\assets\'+$name)}
 Put (Join-Path $root 'frontend\data\arcade-catalog.json') 'frontend\data\arcade-catalog.json'
 foreach($name in @('game-details.json','edicola-c64-series.json')){Put (Join-Path $root ('frontend\data\'+$name)) ('frontend\data\'+$name)}
