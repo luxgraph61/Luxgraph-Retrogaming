@@ -1,8 +1,8 @@
 param(
  [Parameter(Mandatory=$true)][string]$Installer,
  [Parameter(Mandatory=$true)][string]$InstallerFileId,
- [string]$Version='2.2.1',
- [string]$Notes='PC DOS: immagine intera in finestra e a schermo intero. La navetta di Orbit Gate e il raccoglitore di Diamond Rain restano visibili.',
+ [string]$Version='2.2.2',
+ [string]$Notes='PC DOS accetta archivi .7z da Importa giochi e crea uno ZIP per DOSBox Pure, mantenendo i file originali.',
  [string]$Output=(Join-Path $PSScriptRoot '..\distribuzione\Aggiornamenti-Drive\luxgraph-update.json')
 )
 $ErrorActionPreference='Stop'

@@ -1,12 +1,12 @@
 <img src='frontend/ArcadeNeon-preview.png' width='104' align='right' alt='Cabinato LX' />
 
-# Luxgraph Retrogaming 2.2.1 · Arcade Neon
+# Luxgraph Retrogaming 2.2.2 · Arcade Neon
 
-La versione 2.2.1 corregge il taglio del bordo inferiore nei giochi PC DOS. La navetta di Orbit Gate, il raccoglitore di Diamond Rain e le istruzioni restano visibili. Il profilo video è dedicato a DOSBox Pure. Non è necessario reimportare i giochi.
+La versione 2.2.2 importa archivi 7Z per PC DOS. Luxgraph crea uno ZIP per DOSBox Pure, conserva cartelle e dati e lascia intatto il file originale.
 
 Una sala giochi per Windows con un'unica interfaccia per MAME, console e home computer. Grafica fotografica in stile arcade, comandi da joypad, tastiera e mouse, copertine grandi, anteprime video e schede dei giochi.
 
-**Versione 2.2.1.** Il programma integra MAME e 21 profili di sistema. Il setup include sette esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
+**Versione 2.2.2.** Il programma integra MAME e 21 profili di sistema. Il setup include sette esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
 
 ![Luxgraph Retrogaming 2.0](docs/images/dashboard-2.0.0.png)
 
@@ -14,16 +14,18 @@ Una sala giochi per Windows con un'unica interfaccia per MAME, console e home co
 
 | Quale file serve? | Download per Windows 10/11 a 64 bit |
 |---|---|
-| Ho già installato la 2.0, 2.1 o 2.2.0 con il setup | [Aggiornamento 2.2.1 · 8,9 MiB](https://drive.google.com/file/d/1CrswNn7Hc3U23YGYnf_9vqEhhXtlTSGv/view) |
-| Installo Luxgraph per la prima volta | [Setup completo 2.2.1 · 358 MiB](https://drive.google.com/file/d/1p-m25WcPEPvL4VX87gvdZz7sWZ7iEg1Z/view) |
+| Ho già installato la 2.0, 2.1, 2.2.0 o 2.2.1 con il setup | [Aggiornamento 2.2.2 · 8,9 MiB](https://drive.google.com/file/d/1b47SR8mNFira9FxzHRhMuG2e8zHti4n3/view) |
+| Installo Luxgraph per la prima volta | [Setup completo 2.2.2 · 358 MiB](https://drive.google.com/file/d/13mMqAs5mvb3gwFIp_12S6fXqoj82nTds/view) |
 
-Chiudi Luxgraph e gli emulatori. Per aggiornare la 2.0, 2.1 o 2.2.0 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
+Chiudi Luxgraph e gli emulatori. Per aggiornare la 2.0, 2.1, 2.2.0 o 2.2.1 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
 
-I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.2.1.txt).
+I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.2.2.txt).
 
 ### PC DOS
 
 Scegli **PC DOS** nella barra dei sistemi. DOSBox Pure funziona senza BIOS esterno. **Orbit Gate** e **Diamond Rain** sono due giochi originali inclusi con codice sorgente, immagini e anteprime. Usa le frecce sinistra e destra e premi Invio per ricominciare. Blocc Scorr libera la tastiera, poi F11 apre il menu e F10 esce.
+
+In **Arcade, console e BIOS → PC DOS → Importa giochi o immagini disco** seleziona uno o più file .7z, un gioco per archivio. Usa questo comando anche se il 7Z è già nella cartella DOS. La conversione utilizza tar.exe di Windows con supporto 7Z. Sono esclusi gli archivi protetti da password o contenenti collegamenti. Limiti per archivio di 16 GiB decompressi e 100.000 elementi.
 
 Per aggiungere un gioco importa un singolo ZIP con programma e dati insieme oppure copialo in `console-roms/dos`. Puoi usare anche DOSZ, ISO, CHD, IMG e IMA. Se appare il menu di DOSBox Pure scegli il programma di avvio e premi Invio. Alcuni dischi richiedono installazione.
 
@@ -96,7 +98,7 @@ Il catalogo **Nastri edicola C64** permette di consultare collana e numero e acc
 
 - [Installazione, aggiornamento e disinstallazione](docs/INSTALLAZIONE.md)
 - [Uso, controlli, importazione e problemi comuni](docs/USO.md)
-- [Note di rilascio 2.2.1](RELEASE-NOTES-2.2.1.md)
+- [Note di rilascio 2.2.2](RELEASE-NOTES-2.2.2.md)
 - [Changelog](CHANGELOG.md)
 - [Compilazione del frontend](docs/SVILUPPO.md)
 - [Componenti e sorgenti](docs/COMPONENTI.md)

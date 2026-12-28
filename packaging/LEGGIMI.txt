@@ -1,4 +1,7 @@
-LUXGRAPH RETROGAMING 2.2.1 — EDIZIONE PULITA
+LUXGRAPH RETROGAMING 2.2.2 — EDIZIONE PULITA
+
+PC DOS accetta archivi .7z da Importa giochi e crea uno ZIP per DOSBox Pure, mantenendo i file originali.
+Seleziona un archivio per gioco. Per i 7Z usa il pulsante di importazione anche se il file si trova già nella cartella DOS.
 
 Installazione offline per Windows 10/11 a 64 bit. Scegli una cartella diversa
 dalla raccolta MAME originale. Il runtime .NET è privato e incluso.
@@ -8,7 +11,7 @@ dei sistemi visibili, PCSX2, Dolphin, Supermodel, riproduzione e creazione video
 Non sono inclusi i sistemi portatili rimossi dalla dashboard.
 
 PC DOS E TOP 50 ZX SPECTRUM
-PC DOS usa DOSBox Pure senza BIOS esterno. Importa uno ZIP per gioco con
+PC DOS usa DOSBox Pure senza BIOS esterno. Importa uno ZIP o 7Z per gioco con
 programma e dati insieme. Per Orbit Gate e Diamond Rain usa le frecce
 sinistra e destra. Invio ricomincia. Blocc Scorr libera la tastiera,
 poi F11 apre il menu e F10 esce.

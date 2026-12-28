@@ -36,6 +36,13 @@ public partial class ArcadeDesk {
    using(var sw=new StreamWriter(zip.CreateEntry("game2.d64").Open()))sw.Write("unique");
   }
   Check21(ConsoleLibrary.Import(testProfile,new[]{archivePath})==1&&ConsoleLibrary.Import(testProfile,new[]{archivePath})==0,"ZIP misto");
+  var dos7=ConsoleLibrary.Profiles.First(p=>p.Id=="dos");
+  string seven=Store.PathIn("in/prova DOS.7Z");
+  File.WriteAllBytes(seven,Convert.FromBase64String("N3q8ryccAAQgv+ct8AIAAAAAAAAhAAAAAAAAADwO94HgBMoCkV0AXAC8DINuwMub2wqpROR2GqrCjiduIEbD67AS3jSL23e4cp+Lv/TDL9eMw6R5OUTEjDU7/YdlHKVPcDd4udcwxunMFad7Vou4f57rGfSgRRUlzN8paCC1yowRKc5mDzgroHwJw8DWqqsKgn9RjDth36uvJ7GZYb9nU7cZryVvH8Z78FV+o0uY6NINmEQ/Lfc7rWo/rzdck6F+9DTbc5xsmgAKz6fWwSG4s1zObU46Pxrx43VWu4sW1r9ZCCmEHc8VPGXdWyTsQv9Qnfnb3hRQb9FOQ6uLu+dj9bpAu2MHBTqHS/8mc/evrijkCHeFubIvGY3tJLmX9x1QFMU/+r1hw1ZApS7hcqEGxt5UuxHShBgjKF22IsDP6rGSeXC+cPxuTWae+Va0tvgnwxvtoNpMa2MuHyxld7txIzdjc15aD7U8sWRDDndJDDQcPCHCHaJGAlEw8GyKW38tXIdCkvrB8nQvBcAfflHuTAflu9SLRxpmjJbxM427Fw0PqPApM8SizZz2KHmDXCbeOG2E6kmdCLIIiSMP8vG3YJOhNKNHueKCI0IFlvY/t6kx+SrK3LmOLcmIPEWfzsowRbHiLLpVeuJ78F5wyzPHbLbnyGRKP0Z9j8JgxmYHWAH2tg26XsQaBBtQIxWGlEieoR0w3hUIgy8hY10onTQA3IVfa1hLgFD+2B8X+dZ1r//wBlMfKVoayo8cSYYurxq6t7bRrYY8yEtxCuVCweUu7cth4jZqVRMVyJkjNf8ZZYIkG1vIWZ49DSMUyKqbKfVL2iBkwa1SqxpiCiKe4TUdTl5RESqpm7JbiTkgNoGGsq2W/x4yTwyPe4PvAK1RgQFsqFVM9s4QvfDN3YzPAWAKFLppreWcBTwAAAAAgTMHrg/VRjZDVmwpH0gdmrW3YsQwDtRVBEb6IxvSiqqWNUcyRM+VnXI0J+Xt3C4uGnkJif9BGnHeuX5SjO4MMHWkLHNCxvkFLhsGMSeG4+8CZ5NJthcGgpkBCVcABwsBAAEjAwEBBV0AEAAADGYKASznfRIAAA=="));
+  Check21(ConsoleLibrary.Import(dos7,new[]{seven})==1&&ConsoleLibrary.Import(dos7,new[]{seven})==0,"Conversione DOS 7Z e doppioni");
+  using(var z=System.IO.Compression.ZipFile.OpenRead(Path.Combine(ConsoleLibrary.RomFolder(dos7),"prova DOS.zip")))
+   Check21(z.Entries.Count==2&&z.GetEntry("ORBIT.COM")!=null&&z.GetEntry("RAIN.COM")!=null&&File.Exists(seven),"Contenuto 7Z");
+  report.AppendLine("DOS 7Z, archivio originale, contenuto e reimportazione: OK");
   var ps=ConsoleLibrary.Profiles.First(p=>p.Id=="ps1");
   string cue=Put21("in/Disc.cue","FILE \"Track.bin\" BINARY\n");Put21("in/Track.bin","track");
   Check21(ConsoleLibrary.Import(ps,new[]{cue})==2&&ConsoleLibrary.Import(ps,new[]{cue})==0,"Tracce CUE");

@@ -1,9 +1,12 @@
-LUXGRAPH RETROGAMING 2.2.1
+LUXGRAPH RETROGAMING 2.2.2
+
+PC DOS accetta archivi .7z da Importa giochi e crea uno ZIP per DOSBox Pure, mantenendo i file originali.
+Seleziona un archivio per gioco. Per i 7Z usa il pulsante di importazione anche se il file si trova già nella cartella DOS.
 
 PC DOS: immagine intera in finestra e a schermo intero. La navetta di Orbit Gate e il raccoglitore di Diamond Rain restano visibili.
 
 PC DOS E TOP 50 ZX SPECTRUM
-PC DOS usa DOSBox Pure senza BIOS esterno. Importa uno ZIP per gioco con
+PC DOS usa DOSBox Pure senza BIOS esterno. Importa uno ZIP o 7Z per gioco con
 programma e dati insieme. Per Orbit Gate e Diamond Rain usa le frecce
 sinistra e destra. Invio ricomincia. Blocc Scorr libera la tastiera,
 poi F11 apre il menu e F10 esce.
@@ -74,7 +77,7 @@ Guida ufficiale: https://pcsx2.net/docs/configuration/controllers/
 COME PUBBLICARE UN AGGIORNAMENTO (GESTORE)
 Conserva la cartella Drive di distribuzione accessibile a Chiunque abbia il link
 come Lettore. Carica il nuovo setup; annota il suo ID. Genera il catalogo con:
-  packaging/Build-DriveManifest.ps1 -Installer percorso_setup.exe -InstallerFileId ID -Version 2.2.1
+  packaging/Build-DriveManifest.ps1 -Installer percorso_setup.exe -InstallerFileId ID -Version 2.2.2
 Sostituisci il contenuto del file luxgraph-update.json esistente (Gestisci versioni
 su Drive), senza cancellarlo o ricrearlo: il suo ID deve rimanere invariato.
 Carica sempre prima il setup e aggiorna il JSON solo dopo averlo verificato.
