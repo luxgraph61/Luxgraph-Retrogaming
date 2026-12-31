@@ -1,4 +1,6 @@
-LUXGRAPH RETROGAMING 2.2.4
+LUXGRAPH RETROGAMING 2.2.5
+
+Grand Prix 2 per DOS: sterzo sulla levetta sinistra, visuale sulla destra e croce direzionale indipendente.
 
 Dreamcast: la levetta sinistra del primo joypad non attiva più anche la croce direzionale. Usa la levetta per sterzare e la croce per i comandi digitali.
 
@@ -82,7 +84,7 @@ Guida ufficiale: https://pcsx2.net/docs/configuration/controllers/
 COME PUBBLICARE UN AGGIORNAMENTO (GESTORE)
 Conserva la cartella Drive di distribuzione accessibile a Chiunque abbia il link
 come Lettore. Carica il nuovo setup; annota il suo ID. Genera il catalogo con:
-  packaging/Build-DriveManifest.ps1 -Installer percorso_setup.exe -InstallerFileId ID -Version 2.2.4
+  packaging/Build-DriveManifest.ps1 -Installer percorso_setup.exe -InstallerFileId ID -Version 2.2.5
 Sostituisci il contenuto del file luxgraph-update.json esistente (Gestisci versioni
 su Drive), senza cancellarlo o ricrearlo: il suo ID deve rimanere invariato.
 Carica sempre prima il setup e aggiorna il JSON solo dopo averlo verificato.

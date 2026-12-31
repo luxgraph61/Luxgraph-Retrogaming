@@ -1,12 +1,12 @@
 <img src='frontend/ArcadeNeon-preview.png' width='104' align='right' alt='Cabinato LX' />
 
-# Luxgraph Retrogaming 2.2.4 · Arcade Neon
+# Luxgraph Retrogaming 2.2.5 · Arcade Neon
 
-La versione 2.2.4 separa la levetta analogica sinistra dalla croce direzionale del primo joypad Dreamcast. Lo sterzo analogico non invia anche il comando digitale che può cambiare la visuale.
+La versione 2.2.5 separa lo sterzo dalla croce direzionale del primo joypad in Grand Prix 2 per DOS. Gli altri giochi DOS mantengono le impostazioni precedenti.
 
 Una sala giochi per Windows con un'unica interfaccia per MAME, console e home computer. Grafica fotografica in stile arcade, comandi da joypad, tastiera e mouse, copertine grandi, anteprime video e schede dei giochi.
 
-**Versione 2.2.4.** Il programma integra MAME e 21 profili di sistema. Il setup include sette esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
+**Versione 2.2.5.** Il programma integra MAME e 21 profili di sistema. Il setup include sette esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
 
 ![Luxgraph Retrogaming 2.0](docs/images/dashboard-2.0.0.png)
 
@@ -14,12 +14,12 @@ Una sala giochi per Windows con un'unica interfaccia per MAME, console e home co
 
 | Quale file serve? | Download per Windows 10/11 a 64 bit |
 |---|---|
-| Ho già installato una versione dalla 2.0 alla 2.2.3 con il setup | [Aggiornamento 2.2.4 · 8,9 MiB](https://drive.google.com/file/d/19KIBKdgLPPPKgsdITu9joaWVjxmffxDG/view) |
-| Installo Luxgraph per la prima volta | [Setup completo 2.2.4 · 358 MiB](https://drive.google.com/file/d/107qBo9-M0TCa5mA1MeNWJyruANjSduY8/view) |
+| Ho già installato una versione dalla 2.0 alla 2.2.4 con il setup | [Aggiornamento 2.2.5 · 8,9 MiB](https://drive.google.com/file/d/1-Bkh5n-a6NHOcPw0U2nBfCa9ILqInM7B/view) |
+| Installo Luxgraph per la prima volta | [Setup completo 2.2.5 · 358 MiB](https://drive.google.com/file/d/1AgXMPu_JOf0kDt2vZ4sGvf8a0B2R1iUW/view) |
 
-Chiudi Luxgraph e gli emulatori. Per aggiornare una versione dalla 2.0 alla 2.2.3 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
+Chiudi Luxgraph e gli emulatori. Per aggiornare una versione dalla 2.0 alla 2.2.4 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
 
-I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.2.4.txt).
+I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.2.5.txt).
 
 ### Joypad Dreamcast
 
@@ -30,6 +30,8 @@ Chiudi il gioco, riapri Luxgraph e avvia il titolo Dreamcast. Usa la levetta sin
 Apri **Arcade, console e BIOS → Sega Dreamcast → Importa giochi o immagini disco** e seleziona uno o più RAR singoli senza password. Flycast userà i dischi estratti in `console-roms/dreamcast`. Verifica di avere spazio sufficiente. Per GDI, CUE e M3U includi le tracce nello stesso archivio. Il profilo non supporta MDF/MDS. Un RAR non leggibile viene segnalato e gli altri vengono elaborati. È necessario tar.exe di Windows con supporto RAR.
 
 ### PC DOS
+
+Riapri Luxgraph e avvia Grand Prix 2. Con la mappatura automatica di DOSBox Pure e i comandi da tastiera originali usa la levetta sinistra per sterzare e quella destra per la visuale. Sul pad Xbox, A accelera e B frena.
 
 Scegli **PC DOS** nella barra dei sistemi. DOSBox Pure funziona senza BIOS esterno. **Orbit Gate** e **Diamond Rain** sono due giochi originali inclusi con codice sorgente, immagini e anteprime. Usa le frecce sinistra e destra e premi Invio per ricominciare. Blocc Scorr libera la tastiera, poi F11 apre il menu e F10 esce.
 
@@ -106,7 +108,7 @@ Il catalogo **Nastri edicola C64** permette di consultare collana e numero e acc
 
 - [Installazione, aggiornamento e disinstallazione](docs/INSTALLAZIONE.md)
 - [Uso, controlli, importazione e problemi comuni](docs/USO.md)
-- [Note di rilascio 2.2.4](RELEASE-NOTES-2.2.4.md)
+- [Note di rilascio 2.2.5](RELEASE-NOTES-2.2.5.md)
 - [Changelog](CHANGELOG.md)
 - [Compilazione del frontend](docs/SVILUPPO.md)
 - [Componenti e sorgenti](docs/COMPONENTI.md)

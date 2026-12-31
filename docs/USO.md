@@ -89,3 +89,10 @@ Apri **Arcade, console e BIOS → Sega Dreamcast → Importa giochi o immagini d
 La versione 2.2.4 separa la levetta analogica sinistra dalla croce direzionale del primo joypad Dreamcast. Lo sterzo analogico non invia anche il comando digitale che può cambiare la visuale.
 
 Chiudi il gioco, riapri Luxgraph e avvia il titolo Dreamcast. Usa la levetta sinistra per sterzare e la croce per le funzioni digitali. Per i titoli solo digitali usa la croce. Il profilo non cambia le impostazioni di Windows o degli altri sistemi.
+
+
+## Grand Prix 2 dalla 2.2.5
+
+La versione 2.2.5 separa lo sterzo dalla croce direzionale del primo joypad in Grand Prix 2 per DOS. Gli altri giochi DOS mantengono le impostazioni precedenti.
+
+Riapri Luxgraph e avvia Grand Prix 2. Con la mappatura automatica di DOSBox Pure e i comandi da tastiera originali usa la levetta sinistra per sterzare e quella destra per la visuale. Sul pad Xbox, A accelera e B frena.
