@@ -1,8 +1,8 @@
 param(
  [Parameter(Mandatory=$true)][string]$Installer,
  [Parameter(Mandatory=$true)][string]$InstallerFileId,
- [string]$Version='2.2.2',
- [string]$Notes='PC DOS accetta archivi .7z da Importa giochi e crea uno ZIP per DOSBox Pure, mantenendo i file originali.',
+ [string]$Version='2.2.3',
+ [string]$Notes='Dreamcast accetta archivi RAR da Importa giochi. Estrazione automatica nella libreria, controllo delle tracce e originali conservati.',
  [string]$Output=(Join-Path $PSScriptRoot '..\distribuzione\Aggiornamenti-Drive\luxgraph-update.json')
 )
 $ErrorActionPreference='Stop'

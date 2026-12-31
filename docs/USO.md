@@ -75,3 +75,10 @@ La versione 2.2.1 corregge il taglio del bordo inferiore nei giochi PC DOS. La n
 La versione 2.2.2 importa archivi 7Z per PC DOS. Luxgraph crea uno ZIP per DOSBox Pure, conserva cartelle e dati e lascia intatto il file originale.
 
 In **Arcade, console e BIOS → PC DOS → Importa giochi o immagini disco** seleziona uno o più file .7z, un gioco per archivio. Usa questo comando anche se il 7Z è già nella cartella DOS. La conversione utilizza tar.exe di Windows con supporto 7Z. Sono esclusi gli archivi protetti da password o contenenti collegamenti. Limiti per archivio di 16 GiB decompressi e 100.000 elementi.
+
+
+## Archivi Dreamcast RAR dalla 2.2.3
+
+La versione 2.2.3 importa i RAR Dreamcast. Luxgraph estrae i dischi nella libreria, verifica le tracce e conserva gli archivi originali.
+
+Apri **Arcade, console e BIOS → Sega Dreamcast → Importa giochi o immagini disco** e seleziona uno o più RAR singoli senza password. Flycast userà i dischi estratti in `console-roms/dreamcast`. Verifica di avere spazio sufficiente. Per GDI, CUE e M3U includi le tracce nello stesso archivio. Il profilo non supporta MDF/MDS. Un RAR non leggibile viene segnalato e gli altri vengono elaborati. È necessario tar.exe di Windows con supporto RAR.

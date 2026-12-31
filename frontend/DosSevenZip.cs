@@ -12,14 +12,14 @@ public static partial class ConsoleMedia {
   return profile.Id=="dos"&&Path.GetExtension(path).Equals(".7z",StringComparison.OrdinalIgnoreCase);
  }
  // Stream the archive into a ZIP. Never extract or execute a member on Windows.
- static void ConvertDosSeven(string file,string output){
+ static void ReadPacked(string file,bool rar,Action<TarEntry,string,bool> consume){
   var start=new ProcessStartInfo(Path.Combine(Environment.SystemDirectory,"tar.exe")){
    UseShellExecute=false,CreateNoWindow=true,RedirectStandardOutput=true,
    RedirectStandardError=true,RedirectStandardInput=true,WorkingDirectory=Environment.SystemDirectory
   };
   using(var src=File.OpenRead(file)){
-   byte[] magic={55,122,188,175,39,28};
-   if(magic.Any(b=>src.ReadByte()!=b))throw new InvalidDataException("Intestazione 7z non valida.");
+   byte[] magic=rar?new byte[]{82,97,114,33,26,7}:new byte[]{55,122,188,175,39,28};
+   if(magic.Any(b=>src.ReadByte()!=b))throw new InvalidDataException("Intestazione archivio non valida.");
   }
   foreach(var arg in new[]{"-c","--format","pax","-f","-","@"+Path.GetFullPath(file)})start.ArgumentList.Add(arg);
   using(var process=Process.Start(start)){
@@ -28,10 +28,10 @@ public static partial class ConsoleMedia {
    using(var timeout=new Timer(_=>{try{process.Kill();}catch(InvalidOperationException){}},null,600000,Timeout.Infinite)){
     try{
      using(var reader=new TarReader(process.StandardOutput.BaseStream,true))
-     using(var zip=ZipFile.Open(output,ZipArchiveMode.Create)){
+     {
       var names=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
       long remaining=16L*1024*1024*1024;
-      byte[] buffer=new byte[65536];
+
       TarEntry item;
       while((item=reader.GetNextEntry())!=null){
        bool directory=item.EntryType==TarEntryType.Directory;
@@ -45,19 +45,7 @@ public static partial class ConsoleMedia {
         throw new InvalidDataException("Percorso non valido o duplicato: "+item.Name);
        if(names.Count>100000||item.Length>remaining)throw new InvalidDataException("Limite di 16 GiB o 100.000 elementi superato.");
        remaining-=item.Length;
-       var entry=zip.CreateEntry(path+(directory?"/":""),CompressionLevel.Fastest);
-       // Stable timestamps keep byte-based duplicate detection effective.
-       entry.LastWriteTime=new DateTimeOffset(2000,1,1,0,0,0,TimeSpan.Zero);
-       // Fixed blocks keep deflate output independent of pipe read boundaries.
-       if(!directory&&item.Length>0)using(var dest=entry.Open()){
-        long left=item.Length;
-        while(left>0){
-         int bytes=(int)Math.Min(buffer.Length,left);
-         item.DataStream.ReadExactly(buffer,0,bytes);
-         dest.Write(buffer,0,bytes);
-         left-=bytes;
-        }
-       }
+       consume(item,path,directory);
       }
      }
      process.StandardOutput.BaseStream.CopyTo(Stream.Null);
@@ -72,7 +60,22 @@ public static partial class ConsoleMedia {
   string temp=Path.Combine(root,".lux-"+Guid.NewGuid().ToString("N")+".tmp");
   string stem=Path.GetFileNameWithoutExtension(source),name=stem+".zip";
   try{
-   ConvertDosSeven(source,temp);
+   byte[] buffer=new byte[65536];
+   using(var zip=ZipFile.Open(temp,ZipArchiveMode.Create))ReadPacked(source,false,(item,path,directory)=>{
+       var entry=zip.CreateEntry(path+(directory?"/":""),CompressionLevel.Fastest);
+       // Stable timestamps keep byte-based duplicate detection effective.
+       entry.LastWriteTime=new DateTimeOffset(2000,1,1,0,0,0,TimeSpan.Zero);
+       // Fixed blocks keep deflate output independent of pipe read boundaries.
+       if(!directory&&item.Length>0)using(var dest=entry.Open()){
+        long left=item.Length;
+        while(left>0){
+         int bytes=(int)Math.Min(buffer.Length,left);
+         item.DataStream.ReadExactly(buffer,0,bytes);
+         dest.Write(buffer,0,bytes);
+         left-=bytes;
+        }
+       }
+   });
    CheckDos(temp,true);
    long size=new FileInfo(temp).Length;
    if(index.Match(name,size,()=>File.OpenRead(temp))!=null){skipped.Add(Path.GetFileName(source));return 0;}

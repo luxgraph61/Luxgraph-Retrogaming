@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.3
+
+La versione 2.2.3 importa i RAR Dreamcast. Luxgraph estrae i dischi nella libreria, verifica le tracce e conserva gli archivi originali.
+
 ## 2.2.2
 
 La versione 2.2.2 importa archivi 7Z per PC DOS. Luxgraph crea uno ZIP per DOSBox Pure, conserva cartelle e dati e lascia intatto il file originale.

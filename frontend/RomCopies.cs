@@ -52,8 +52,8 @@ public static partial class ConsoleMedia {
   }
  }
  static readonly object importGate=new object();
- public static int Import(ConsoleProfile p,IEnumerable<string> sources,List<string> skipped=null){
-  lock(importGate)return ImportLocked(p,sources,skipped??new List<string>());
+ public static int Import(ConsoleProfile p,IEnumerable<string> sources,List<string> skipped=null,List<string> errors=null){
+  lock(importGate)return ImportLocked(p,sources,skipped??new List<string>(),errors);
  }
  static int ImportZip(ConsoleProfile p,string file,string root,ImportIndex index,List<string> skipped){
   using(var zip=ZipFile.OpenRead(file)){

@@ -1,4 +1,7 @@
-LUXGRAPH RETROGAMING 2.2.2 — EDIZIONE PULITA
+LUXGRAPH RETROGAMING 2.2.3 — EDIZIONE PULITA
+
+Dreamcast accetta archivi RAR da Importa giochi. Estrazione automatica nella libreria, controllo delle tracce e originali conservati.
+Usa archivi singoli senza password. MDF/MDS non supportati. Serve spazio per i dischi estratti.
 
 PC DOS accetta archivi .7z da Importa giochi e crea uno ZIP per DOSBox Pure, mantenendo i file originali.
 Seleziona un archivio per gioco. Per i 7Z usa il pulsante di importazione anche se il file si trova già nella cartella DOS.
