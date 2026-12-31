@@ -82,3 +82,10 @@ In **Arcade, console e BIOS → PC DOS → Importa giochi o immagini disco** sel
 La versione 2.2.3 importa i RAR Dreamcast. Luxgraph estrae i dischi nella libreria, verifica le tracce e conserva gli archivi originali.
 
 Apri **Arcade, console e BIOS → Sega Dreamcast → Importa giochi o immagini disco** e seleziona uno o più RAR singoli senza password. Flycast userà i dischi estratti in `console-roms/dreamcast`. Verifica di avere spazio sufficiente. Per GDI, CUE e M3U includi le tracce nello stesso archivio. Il profilo non supporta MDF/MDS. Un RAR non leggibile viene segnalato e gli altri vengono elaborati. È necessario tar.exe di Windows con supporto RAR.
+
+
+## Joypad Dreamcast dalla 2.2.4
+
+La versione 2.2.4 separa la levetta analogica sinistra dalla croce direzionale del primo joypad Dreamcast. Lo sterzo analogico non invia anche il comando digitale che può cambiare la visuale.
+
+Chiudi il gioco, riapri Luxgraph e avvia il titolo Dreamcast. Usa la levetta sinistra per sterzare e la croce per le funzioni digitali. Per i titoli solo digitali usa la croce. Il profilo non cambia le impostazioni di Windows o degli altri sistemi.

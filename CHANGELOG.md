@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.4
+
+La versione 2.2.4 separa la levetta analogica sinistra dalla croce direzionale del primo joypad Dreamcast. Lo sterzo analogico non invia anche il comando digitale che può cambiare la visuale.
+
 ## 2.2.3
 
 La versione 2.2.3 importa i RAR Dreamcast. Luxgraph estrae i dischi nella libreria, verifica le tracce e conserva gli archivi originali.

@@ -1,12 +1,12 @@
 <img src='frontend/ArcadeNeon-preview.png' width='104' align='right' alt='Cabinato LX' />
 
-# Luxgraph Retrogaming 2.2.3 · Arcade Neon
+# Luxgraph Retrogaming 2.2.4 · Arcade Neon
 
-La versione 2.2.3 importa i RAR Dreamcast. Luxgraph estrae i dischi nella libreria, verifica le tracce e conserva gli archivi originali.
+La versione 2.2.4 separa la levetta analogica sinistra dalla croce direzionale del primo joypad Dreamcast. Lo sterzo analogico non invia anche il comando digitale che può cambiare la visuale.
 
 Una sala giochi per Windows con un'unica interfaccia per MAME, console e home computer. Grafica fotografica in stile arcade, comandi da joypad, tastiera e mouse, copertine grandi, anteprime video e schede dei giochi.
 
-**Versione 2.2.3.** Il programma integra MAME e 21 profili di sistema. Il setup include sette esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
+**Versione 2.2.4.** Il programma integra MAME e 21 profili di sistema. Il setup include sette esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
 
 ![Luxgraph Retrogaming 2.0](docs/images/dashboard-2.0.0.png)
 
@@ -14,12 +14,16 @@ Una sala giochi per Windows con un'unica interfaccia per MAME, console e home co
 
 | Quale file serve? | Download per Windows 10/11 a 64 bit |
 |---|---|
-| Ho già installato una versione dalla 2.0 alla 2.2.2 con il setup | [Aggiornamento 2.2.3 · 8,9 MiB](https://drive.google.com/file/d/1DfAmxiI3wql07a5wKGWOb3FEXy_LIpG5/view) |
-| Installo Luxgraph per la prima volta | [Setup completo 2.2.3 · 358 MiB](https://drive.google.com/file/d/1bgWsbe6AO2qjMdYOx3lc4jg7fXQRXnvH/view) |
+| Ho già installato una versione dalla 2.0 alla 2.2.3 con il setup | [Aggiornamento 2.2.4 · 8,9 MiB](https://drive.google.com/file/d/19KIBKdgLPPPKgsdITu9joaWVjxmffxDG/view) |
+| Installo Luxgraph per la prima volta | [Setup completo 2.2.4 · 358 MiB](https://drive.google.com/file/d/107qBo9-M0TCa5mA1MeNWJyruANjSduY8/view) |
 
-Chiudi Luxgraph e gli emulatori. Per aggiornare una versione dalla 2.0 alla 2.2.2 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
+Chiudi Luxgraph e gli emulatori. Per aggiornare una versione dalla 2.0 alla 2.2.3 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
 
-I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.2.3.txt).
+I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.2.4.txt).
+
+### Joypad Dreamcast
+
+Chiudi il gioco, riapri Luxgraph e avvia il titolo Dreamcast. Usa la levetta sinistra per sterzare e la croce per le funzioni digitali. Per i titoli solo digitali usa la croce. Il profilo non cambia le impostazioni di Windows o degli altri sistemi.
 
 ### Dreamcast e archivi RAR
 
@@ -102,7 +106,7 @@ Il catalogo **Nastri edicola C64** permette di consultare collana e numero e acc
 
 - [Installazione, aggiornamento e disinstallazione](docs/INSTALLAZIONE.md)
 - [Uso, controlli, importazione e problemi comuni](docs/USO.md)
-- [Note di rilascio 2.2.3](RELEASE-NOTES-2.2.3.md)
+- [Note di rilascio 2.2.4](RELEASE-NOTES-2.2.4.md)
 - [Changelog](CHANGELOG.md)
 - [Compilazione del frontend](docs/SVILUPPO.md)
 - [Componenti e sorgenti](docs/COMPONENTI.md)

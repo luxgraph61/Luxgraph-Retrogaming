@@ -37,6 +37,11 @@ public partial class ArcadeDesk {
   }
   Check21(ConsoleLibrary.Import(testProfile,new[]{archivePath})==1&&ConsoleLibrary.Import(testProfile,new[]{archivePath})==0,"ZIP misto");
   var dcRar=ConsoleLibrary.Profiles.First(p=>p.Id=="dreamcast");
+  string dcConfig=ConsoleLibrary.AppendConfigs(dcRar).Split('|').Last();
+  Check21(Path.GetFileName(dcConfig)=="dreamcast-input.cfg"&&ConsoleLibrary.Profiles.Where(q=>q.Id!="dreamcast").All(q=>!ConsoleLibrary.AppendConfigs(q).Contains("dreamcast-input.cfg")),"Profilo Dreamcast separato");
+  var dcLines=File.ReadAllLines(Path.Combine(actual,"frontend","dreamcast-input.cfg"));
+  Check21(new[]{"up","down","left","right"}.All(dir=>dcLines.Contains("input_player1_"+dir+"_axis = \"nul\""))&&dcLines.Contains("input_player1_analog_dpad_mode = \"0\""),"Assi digitali Dreamcast");
+  report.AppendLine("Dreamcast P1, profilo separato e assi digitali disattivati: OK");
   string goodRar=Store.PathIn("in/test DC.RAR"),badRar=Store.PathIn("in/partial.rar");
   File.WriteAllBytes(goodRar,Convert.FromBase64String("UmFyIRoHAM+QcwAADQAAAAAAAAB3D3QAgC0AIQAAACEAAAACQRe6oQAAIVQUMA0AIAAAAGRhdGEvZGlzYy5nZGkxDQoxIDAgNCAyMzUyICJ0cmFjayBvbmUuYmluIiAwDQr4KnQAgDIACQAAAAkAAAACA2qYKwAAIVQUMBIAIAAAAGRhdGEvdHJhY2sgb25lLmJpbnRlc3QtZGF0YcQ9ewBABwA="));
   File.WriteAllBytes(badRar,Convert.FromBase64String("UmFyIRoHAM+QcwAADQAAAAAAAAB3D3QAgC0AIQAAACEAAAACQRe6oQAAIVQUMA0AIAAAAGRhdGEvZGlzYy5nZGkxDQoxIDAgNCAyMzUyICJ0cmFjayBvbmUuYmluIiAwDQrEPXsAQAcA"));

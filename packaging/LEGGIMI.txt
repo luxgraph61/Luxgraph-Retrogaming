@@ -1,4 +1,6 @@
-LUXGRAPH RETROGAMING 2.2.3 — EDIZIONE PULITA
+LUXGRAPH RETROGAMING 2.2.4 — EDIZIONE PULITA
+
+Dreamcast: la levetta sinistra del primo joypad non attiva più anche la croce direzionale. Usa la levetta per sterzare e la croce per i comandi digitali.
 
 Dreamcast accetta archivi RAR da Importa giochi. Estrazione automatica nella libreria, controllo delle tracce e originali conservati.
 Usa archivi singoli senza password. MDF/MDS non supportati. Serve spazio per i dischi estratti.

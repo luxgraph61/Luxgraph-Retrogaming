@@ -1,8 +1,8 @@
 param(
  [Parameter(Mandatory=$true)][string]$Installer,
  [Parameter(Mandatory=$true)][string]$InstallerFileId,
- [string]$Version='2.2.3',
- [string]$Notes='Dreamcast accetta archivi RAR da Importa giochi. Estrazione automatica nella libreria, controllo delle tracce e originali conservati.',
+ [string]$Version='2.2.4',
+ [string]$Notes='Dreamcast: la levetta sinistra del primo joypad non attiva più anche la croce direzionale. Usa la levetta per sterzare e la croce per i comandi digitali.',
  [string]$Output=(Join-Path $PSScriptRoot '..\distribuzione\Aggiornamenti-Drive\luxgraph-update.json')
 )
 $ErrorActionPreference='Stop'
