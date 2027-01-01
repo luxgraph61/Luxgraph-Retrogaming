@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.6
+
+La versione 2.2.6 aggiunge un filtro CRT VGA opzionale ai giochi PC DOS. La modalità Originale è attiva per impostazione predefinita.
+
 ## 2.2.5
 
 La versione 2.2.5 separa lo sterzo dalla croce direzionale del primo joypad in Grand Prix 2 per DOS. Gli altri giochi DOS mantengono le impostazioni precedenti.

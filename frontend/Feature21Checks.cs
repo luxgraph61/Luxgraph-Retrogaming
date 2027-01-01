@@ -25,6 +25,14 @@ public partial class ArcadeDesk {
    }
   }
   report.AppendLine("5 colonne, 2 direzioni, selezione per ID: OK");
+  foreach(string sys in new[]{"dos","dreamcast"})foreach(int mode in new[]{0,1,2}){
+   var argsCrt=new List<string>();string appendCrt="base";
+   ConsoleLibrary.ApplyDosCrt(ConsoleLibrary.Profiles.First(q=>q.Id==sys),mode,argsCrt,ref appendCrt);
+   bool active=sys=="dos"&&mode>0;
+   Check21(active?argsCrt.Count==2&&argsCrt[0]=="--set-shader"&&argsCrt[1].EndsWith(mode==1?"full.slangp":"17.slangp")&&appendCrt.EndsWith("dos-crt.cfg"):argsCrt.Count==0&&appendCrt=="base","Scelta CRT");
+  }
+  Check21(new JsonCodec().Deserialize<Preferences>("{}").DosCrtMode==0,"CRT predefinito");
+  report.AppendLine("CRT opzionale PC DOS, due dimensioni, disattivazione e isolamento: OK");
   Hide();Store.Root=fixture;Store.Pref=new Preferences();Store.Games=new List<Game>();Directory.CreateDirectory(Store.Home);
   var testProfile=ConsoleLibrary.Profiles.First(p=>p.Id=="c64");
   string sample=new string('a',10000),rom=Put21("in/a/Test.d64",sample),renamed=Put21("in/b/Renamed.d64",sample),variant=Put21("in/c/Test.d64",sample.Substring(0,9999)+"b");

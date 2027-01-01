@@ -1,12 +1,12 @@
 <img src='frontend/ArcadeNeon-preview.png' width='104' align='right' alt='Cabinato LX' />
 
-# Luxgraph Retrogaming 2.2.5 · Arcade Neon
+# Luxgraph Retrogaming 2.2.6 · Arcade Neon
 
-La versione 2.2.5 separa lo sterzo dalla croce direzionale del primo joypad in Grand Prix 2 per DOS. Gli altri giochi DOS mantengono le impostazioni precedenti.
+La versione 2.2.6 aggiunge un filtro CRT VGA opzionale ai giochi PC DOS. La modalità Originale è attiva per impostazione predefinita.
 
 Una sala giochi per Windows con un'unica interfaccia per MAME, console e home computer. Grafica fotografica in stile arcade, comandi da joypad, tastiera e mouse, copertine grandi, anteprime video e schede dei giochi.
 
-**Versione 2.2.5.** Il programma integra MAME e 21 profili di sistema. Il setup include sette esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
+**Versione 2.2.6.** Il programma integra MAME e 21 profili di sistema. Il setup include sette esempi gratuiti con immagini, video e istruzioni; la raccolta personale di ROM e i BIOS proprietari esterni non sono inclusi.
 
 ![Luxgraph Retrogaming 2.0](docs/images/dashboard-2.0.0.png)
 
@@ -14,12 +14,12 @@ Una sala giochi per Windows con un'unica interfaccia per MAME, console e home co
 
 | Quale file serve? | Download per Windows 10/11 a 64 bit |
 |---|---|
-| Ho già installato una versione dalla 2.0 alla 2.2.4 con il setup | [Aggiornamento 2.2.5 · 8,9 MiB](https://drive.google.com/file/d/1-Bkh5n-a6NHOcPw0U2nBfCa9ILqInM7B/view) |
-| Installo Luxgraph per la prima volta | [Setup completo 2.2.5 · 358 MiB](https://drive.google.com/file/d/1AgXMPu_JOf0kDt2vZ4sGvf8a0B2R1iUW/view) |
+| Ho già installato una versione dalla 2.0 alla 2.2.5 con il setup | [Aggiornamento 2.2.6 · 8,9 MiB](https://drive.google.com/file/d/12QEeF1P5XMr3XDux7QzF6hVUNfY5FKDw/view) |
+| Installo Luxgraph per la prima volta | [Setup completo 2.2.6 · 358 MiB](https://drive.google.com/file/d/1b3qewbYYAGCku-5zQu7a4yvARhnjWhPP/view) |
 
-Chiudi Luxgraph e gli emulatori. Per aggiornare una versione dalla 2.0 alla 2.2.4 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
+Chiudi Luxgraph e gli emulatori. Per aggiornare una versione dalla 2.0 alla 2.2.5 scegli la stessa cartella. Giochi, BIOS, preferiti, salvataggi e impostazioni vengono conservati. Dalla 2.1 scegli **Aggiorna programma → Verifica aggiornamenti**. Il programma controlla dimensione e SHA-256 prima di avviare il pacchetto con il tuo consenso.
 
-I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.2.5.txt).
+I download sono ospitati su Google Drive. [Controlla le impronte SHA-256 dei due file](SHA256-2.2.6.txt).
 
 ### Joypad Dreamcast
 
@@ -30,6 +30,14 @@ Chiudi il gioco, riapri Luxgraph e avvia il titolo Dreamcast. Usa la levetta sin
 Apri **Arcade, console e BIOS → Sega Dreamcast → Importa giochi o immagini disco** e seleziona uno o più RAR singoli senza password. Flycast userà i dischi estratti in `console-roms/dreamcast`. Verifica di avere spazio sufficiente. Per GDI, CUE e M3U includi le tracce nello stesso archivio. Il profilo non supporta MDF/MDS. Un RAR non leggibile viene segnalato e gli altri vengono elaborati. È necessario tar.exe di Windows con supporto RAR.
 
 ### PC DOS
+
+Apri **Arcade, console e BIOS → PC DOS → Monitor PC DOS**. La scelta si salva subito e si applica al prossimo avvio del gioco.
+
+- **Originale** disattiva il filtro e ripristina le proporzioni precedenti.
+- **CRT VGA 4:3 · tutta altezza** ricrea una leggera trama dei fosfori e linee di scansione sottili.
+- **CRT VGA 4:3 · circa 17″ su monitor 27″** centra l’immagine con un bordo nero. La diagonale è stimata a schermo intero su un pannello 16:9 da 27″. In finestra la misura varia.
+
+Il filtro usa uno shader Slang con il driver D3D11 incluso e non modifica gli altri sistemi.
 
 Riapri Luxgraph e avvia Grand Prix 2. Con la mappatura automatica di DOSBox Pure e i comandi da tastiera originali usa la levetta sinistra per sterzare e quella destra per la visuale. Sul pad Xbox, A accelera e B frena.
 
@@ -108,7 +116,7 @@ Il catalogo **Nastri edicola C64** permette di consultare collana e numero e acc
 
 - [Installazione, aggiornamento e disinstallazione](docs/INSTALLAZIONE.md)
 - [Uso, controlli, importazione e problemi comuni](docs/USO.md)
-- [Note di rilascio 2.2.5](RELEASE-NOTES-2.2.5.md)
+- [Note di rilascio 2.2.6](RELEASE-NOTES-2.2.6.md)
 - [Changelog](CHANGELOG.md)
 - [Compilazione del frontend](docs/SVILUPPO.md)
 - [Componenti e sorgenti](docs/COMPONENTI.md)

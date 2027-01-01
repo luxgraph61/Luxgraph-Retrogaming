@@ -20,6 +20,7 @@ public class Game {
  public string AuditModern, AuditLegacy;
 }
 public class Preferences {
+ public int DosCrtMode;
  public List<string> Favorites = new List<string>{"crush","arkanoid","centiped","galaga","frogger","puckman"};
  public string Provider="winhybrid";
  public int Coin=9, Start=10;

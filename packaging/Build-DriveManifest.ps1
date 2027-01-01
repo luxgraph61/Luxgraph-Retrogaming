@@ -1,8 +1,8 @@
 param(
  [Parameter(Mandatory=$true)][string]$Installer,
  [Parameter(Mandatory=$true)][string]$InstallerFileId,
- [string]$Version='2.2.5',
- [string]$Notes='Grand Prix 2 per DOS: sterzo sulla levetta sinistra, visuale sulla destra e croce direzionale indipendente.',
+ [string]$Version='2.2.6',
+ [string]$Notes='PC DOS: effetto CRT VGA facoltativo. In Arcade, console e BIOS scegli PC DOS e poi Monitor PC DOS. Originale disattiva il filtro. Le modalità CRT mostrano il formato 4:3 a tutta altezza o circa 17 pollici su un monitor 27 pollici 16:9 a schermo intero.',
  [string]$Output=(Join-Path $PSScriptRoot '..\distribuzione\Aggiornamenti-Drive\luxgraph-update.json')
 )
 $ErrorActionPreference='Stop'

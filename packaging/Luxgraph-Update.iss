@@ -1,5 +1,5 @@
 #ifndef AppRelease
- #define AppRelease "2.2.5"
+ #define AppRelease "2.2.6"
 #endif
 #ifndef RootDir
  #error "Passare /DRootDir con la cartella del progetto"
@@ -36,6 +36,10 @@ InfoBeforeFile={#RootDir}\frontend\NOVITA-2.1.txt
 Name: "italian"; MessagesFile: "compiler:Languages\Italian.isl"
 
 [Files]
+Source: "{#RootDir}\frontend\dos-crt.cfg"; DestDir: "{app}\frontend"; Flags: ignoreversion
+Source: "{#RootDir}\frontend\dos-crt.slang"; DestDir: "{app}\frontend"; Flags: ignoreversion
+Source: "{#RootDir}\frontend\dos-crt-full.slangp"; DestDir: "{app}\frontend"; Flags: ignoreversion
+Source: "{#RootDir}\frontend\dos-crt-17.slangp"; DestDir: "{app}\frontend"; Flags: ignoreversion
 Source: "{#RootDir}\frontend\gp2-input.cfg"; DestDir: "{app}\frontend"; Flags: ignoreversion
 Source: "{#RootDir}\frontend\dreamcast-input.cfg"; DestDir: "{app}\frontend"; Flags: ignoreversion
 Source: "{#RootDir}\frontend\dos-video.cfg"; DestDir: "{app}\frontend"; Flags: ignoreversion
@@ -93,7 +97,7 @@ begin
             FileExists(ExpandConstant('{app}\runtime\dotnet.exe')) and
             FileExists(ExpandConstant('{app}\emulators\PCSX2\pcsx2-qt.exe')) and
             GetVersionNumbers(ExpandConstant('{app}\frontend\ArcadeDesk.exe'), MS, LS);
-  if Result then Result := (MS >= $00020000) and (MS <= $00020002) and ((MS <> $00020002) or (LS <= $00050000));
+  if Result then Result := (MS >= $00020000) and (MS <= $00020002) and ((MS <> $00020002) or (LS <= $00060000));
 end;
 
 function MatchesRegisteredDirectory: Boolean;
