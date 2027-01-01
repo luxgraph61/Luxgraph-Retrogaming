@@ -1,4 +1,7 @@
-LUXGRAPH RETROGAMING 2.2.6 — EDIZIONE PULITA
+LUXGRAPH RETROGAMING 2.3.0 — EDIZIONE PULITA
+
+Nuova sezione Classifiche per Console, Computer e Arcade. Cerca per titolo e genere, filtra i giochi presenti o da cercare e apri la gestione delle importazioni.
+Le Top Luxgraph sono selezioni editoriali. Le ROM delle classifiche non sono incluse.
 
 PC DOS: effetto CRT VGA facoltativo. In Arcade, console e BIOS scegli PC DOS e poi Monitor PC DOS. Originale disattiva il filtro. Le modalità CRT mostrano il formato 4:3 a tutta altezza o circa 17 pollici su un monitor 27 pollici 16:9 a schermo intero.
 

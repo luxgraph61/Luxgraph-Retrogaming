@@ -33,6 +33,10 @@ public partial class ArcadeDesk {
   }
   Check21(new JsonCodec().Deserialize<Preferences>("{}").DosCrtMode==0,"CRT predefinito");
   report.AppendLine("CRT opzionale PC DOS, due dimensioni, disattivazione e isolamento: OK");
+  Check21(Ranking.All.Select(r=>r.SystemId).Distinct().Count()==22,"Sistemi nelle classifiche");
+  foreach(var board in Ranking.All){board.Ensure();Check21(board.Titles.Count>0&&board.Titles.All(t=>!String.IsNullOrWhiteSpace(t.Title)),"Classifica vuota");}
+  var dosRank=Ranking.All.Single(r=>r.SystemId=="dos");ApplyRanking(dosRank,null);Check21(filter.Text==dosRank.Chart.Name&&systemPicker.Text=="PC DOS","Filtro classifica PC DOS");
+  report.AppendLine("Classifiche: "+Ranking.All.Count+" elenchi su 22 sistemi e filtro PC DOS OK");
   Hide();Store.Root=fixture;Store.Pref=new Preferences();Store.Games=new List<Game>();Directory.CreateDirectory(Store.Home);
   var testProfile=ConsoleLibrary.Profiles.First(p=>p.Id=="c64");
   string sample=new string('a',10000),rom=Put21("in/a/Test.d64",sample),renamed=Put21("in/b/Renamed.d64",sample),variant=Put21("in/c/Test.d64",sample.Substring(0,9999)+"b");

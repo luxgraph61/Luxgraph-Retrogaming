@@ -1,4 +1,7 @@
-LUXGRAPH RETROGAMING 2.2.6
+LUXGRAPH RETROGAMING 2.3.0
+
+Nuova sezione Classifiche per Console, Computer e Arcade. Cerca per titolo e genere, filtra i giochi presenti o da cercare e apri la gestione delle importazioni.
+Le Top Luxgraph sono selezioni editoriali. Le ROM delle classifiche non sono incluse.
 
 PC DOS: effetto CRT VGA facoltativo. In Arcade, console e BIOS scegli PC DOS e poi Monitor PC DOS. Originale disattiva il filtro. Le modalità CRT mostrano il formato 4:3 a tutta altezza o circa 17 pollici su un monitor 27 pollici 16:9 a schermo intero.
 
@@ -86,7 +89,7 @@ Guida ufficiale: https://pcsx2.net/docs/configuration/controllers/
 COME PUBBLICARE UN AGGIORNAMENTO (GESTORE)
 Conserva la cartella Drive di distribuzione accessibile a Chiunque abbia il link
 come Lettore. Carica il nuovo setup; annota il suo ID. Genera il catalogo con:
-  packaging/Build-DriveManifest.ps1 -Installer percorso_setup.exe -InstallerFileId ID -Version 2.2.6
+  packaging/Build-DriveManifest.ps1 -Installer percorso_setup.exe -InstallerFileId ID -Version 2.3.0
 Sostituisci il contenuto del file luxgraph-update.json esistente (Gestisci versioni
 su Drive), senza cancellarlo o ricrearlo: il suo ID deve rimanere invariato.
 Carica sempre prima il setup e aggiorna il JSON solo dopo averlo verificato.

@@ -1,4 +1,4 @@
-param([string]$Version='2.2.6',[string]$Root=(Split-Path $PSScriptRoot -Parent))
+param([string]$Version='2.3.0',[string]$Root=(Split-Path $PSScriptRoot -Parent))
 $ErrorActionPreference='Stop'
 $ProgressPreference='SilentlyContinue'
 $root=[IO.Path]::GetFullPath($Root)

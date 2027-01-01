@@ -1,4 +1,4 @@
-param([string]$Version='2.2.6')
+param([string]$Version='2.3.0')
 $ErrorActionPreference='Stop'
 $workspace='C:\mame'
 $setup=Join-Path $workspace ('distribuzione\Luxgraph-Retrogaming-Setup-'+$Version+'.exe')

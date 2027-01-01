@@ -109,3 +109,16 @@ Apri **Arcade, console e BIOS → PC DOS → Monitor PC DOS**. La scelta si salv
 - **CRT VGA 4:3 · circa 17″ su monitor 27″** centra l’immagine con un bordo nero. La diagonale è stimata a schermo intero su un pannello 16:9 da 27″. In finestra la misura varia.
 
 Il filtro usa uno shader Slang con il driver D3D11 incluso e non modifica gli altri sistemi.
+
+
+## Classifiche dalla 2.3.0
+
+La versione 2.3.0 aggiunge **Classifiche** con 24 liste per 22 sistemi, suddivise in Console, Computer e Arcade.
+
+Apri **Classifiche** nella barra laterale e scegli la categoria e il sistema. Puoi filtrare per genere e cercare per titolo o nome alternativo.
+
+- **In libreria** mostra i giochi riconosciuti. Con un doppio clic o **Vai al gioco** selezioni il titolo nella dashboard.
+- **Da cercare** mostra cosa manca. Usa **Copia titolo** per la ricerca o **Importa** per scegliere un file locale. Per MAME, **Nome set** indica il nome del set da cercare.
+- **Tutti i presenti** porta in libreria i risultati della classifica già disponibili.
+
+Le nuove Top sono selezioni editoriali Luxgraph. Restano disponibili la Top 50 Spectrum e le tre raccolte MAME, anche con elenchi parziali o senza ordine di merito. Il riconoscimento confronta nomi dei file, titoli e varianti. Ogni gioco conta una volta anche se presente in più edizioni. Nomi diversi possono sfuggire alla ricerca e la presenza in elenco non garantisce che il gioco si avvii.

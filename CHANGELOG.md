@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.0
+
+La versione 2.3.0 aggiunge **Classifiche** con 24 liste per 22 sistemi, suddivise in Console, Computer e Arcade.
+
 ## 2.2.6
 
 La versione 2.2.6 aggiunge un filtro CRT VGA opzionale ai giochi PC DOS. La modalità Originale è attiva per impostazione predefinita.
